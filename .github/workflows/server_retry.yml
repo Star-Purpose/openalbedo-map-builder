@@ -1,0 +1,146 @@
+# Asks Oracle Cloud for the web server (web-1, Always Free Arm: 4 OCPU / 24 GB at most) until it gets
+# one. Oracle often has no free Arm machines in Mumbai. GitHub often skips frequent schedules, so
+# each run keeps asking every 5 minutes for about 5 and a half hours, then starts the next run itself.
+# The hourly schedule only restarts the chain if it ever breaks. Once the server exists at full
+# size, the workflow switches itself off.
+#
+# Repository secrets (Settings -> Secrets and variables -> Actions):
+#   OCI_USER, OCI_TENANCY, OCI_FINGERPRINT, OCI_REGION  from Oracle's "Configuration file preview"
+#   OCI_KEY                                              the API private key (.pem), whole file
+#   SERVER_SSH_PUBLIC_KEY                                the public SSH key for logging in to the server
+# Network: the VCN "web-vcn" made with the VCN Wizard; its public subnet is used.
+name: Server retry
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write          # to switch this workflow off when done
+
+concurrency:
+  group: server-retry
+  cancel-in-progress: false
+
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      NAME: web-1
+      SHAPE: VM.Standard.A1.Flex
+      BOOT_GB: "100"
+    steps:
+      - name: Skip when the secrets are not set
+        id: check
+        env:
+          KEY: ${{ secrets.OCI_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then echo "The Oracle secrets are not set yet."; echo "go=no" >> "$GITHUB_OUTPUT"; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Oracle command line
+        if: steps.check.outputs.go == 'yes'
+        run: pip install --quiet oci-cli
+
+      - name: Oracle sign-in
+        if: steps.check.outputs.go == 'yes'
+        env:
+          OCI_USER: ${{ secrets.OCI_USER }}
+          OCI_TENANCY: ${{ secrets.OCI_TENANCY }}
+          OCI_FINGERPRINT: ${{ secrets.OCI_FINGERPRINT }}
+          OCI_REGION: ${{ secrets.OCI_REGION }}
+          OCI_KEY: ${{ secrets.OCI_KEY }}
+        run: |
+          mkdir -p ~/.oci
+          printf '%s\n' "$OCI_KEY" > ~/.oci/key.pem
+          chmod 600 ~/.oci/key.pem
+          printf '[DEFAULT]\nuser=%s\nfingerprint=%s\ntenancy=%s\nregion=%s\nkey_file=~/.oci/key.pem\n' \
+            "$OCI_USER" "$OCI_FINGERPRINT" "$OCI_TENANCY" "$OCI_REGION" > ~/.oci/config
+          chmod 600 ~/.oci/config
+
+      - name: Ask for the server
+        if: steps.check.outputs.go == 'yes'
+        id: ask
+        env:
+          C: ${{ secrets.OCI_TENANCY }}
+          SSH_KEY: ${{ secrets.SERVER_SSH_PUBLIC_KEY }}
+        run: |
+          set -u
+          export SUPPRESS_LABEL_WARNING=True
+          printf '%s\n' "$SSH_KEY" > ssh.pub
+
+          # One round: 0 = full-size server exists, 1 = not yet, 2 = Oracle said something unexpected.
+          round() {
+            ID=$(oci compute instance list -c "$C" --display-name "$NAME" --all \
+                 --query 'data[?"lifecycle-state"!=`TERMINATED`].id | [0]' --raw-output 2>/dev/null || true)
+            if [ -n "$ID" ] && [ "$ID" != "null" ]; then
+              OCPU=$(oci compute instance get --instance-id "$ID" --query 'data."shape-config".ocpus' --raw-output)
+              echo "$NAME exists with $OCPU OCPU."
+              [ "${OCPU%.*}" -ge 4 ] && return 0
+              if oci compute instance update --instance-id "$ID" --force \
+                   --shape-config '{"ocpus": 4, "memoryInGBs": 24}' > /dev/null 2> err.txt; then
+                echo "Grown to 4 OCPU / 24 GB."; return 0
+              fi
+              echo "Not grown yet: $(grep -o '"message": "[^"]*"' err.txt | head -1)"
+              return 1
+            fi
+            for AD in $ADS; do
+              for SIZE in "4 24" "2 12" "1 6"; do
+                set -- $SIZE
+                if oci compute instance launch -c "$C" --availability-domain "$AD" --display-name "$NAME" \
+                     --shape "$SHAPE" --shape-config "{\"ocpus\": $1, \"memoryInGBs\": $2}" \
+                     --image-id "$IMAGE" --subnet-id "$SUBNET" --assign-public-ip true \
+                     --boot-volume-size-in-gbs "$BOOT_GB" --ssh-authorized-keys-file ssh.pub > out.json 2> err.txt; then
+                  echo "CREATED in $AD with $1 OCPU / $2 GB."
+                  [ "$1" = 4 ] && return 0
+                  return 1
+                fi
+                MSG=$(grep -o '"message": "[^"]*"' err.txt | head -1)
+                echo "$AD, $1 OCPU: $MSG"
+                case "$MSG" in
+                  *"ut of capacity"*|*"ut of host capacity"*|*"TooManyRequests"*|*"Too many requests"*) sleep 20 ;;
+                  *) echo "::error::Unexpected answer from Oracle: $MSG"; return 2 ;;
+                esac
+              done
+            done
+            return 1
+          }
+
+          VCN=$(oci network vcn list -c "$C" --display-name web-vcn --query 'data[0].id' --raw-output)
+          SUBNET=$(oci network subnet list -c "$C" --vcn-id "$VCN" \
+                   --query 'data[?"prohibit-public-ip-on-vnic"==`false`].id | [0]' --raw-output)
+          IMAGE=$(oci compute image list -c "$C" --operating-system "Canonical Ubuntu" --operating-system-version "24.04" \
+                  --shape "$SHAPE" --sort-by TIMECREATED --sort-order DESC --query 'data[0].id' --raw-output)
+          ADS=$(oci iam availability-domain list -c "$C" --query 'data[].name' --raw-output | tr -d '[]",')
+          echo "Network $SUBNET, image $IMAGE"
+
+          END=$(( $(date +%s) + 330 * 60 ))
+          N=0
+          while [ "$(date +%s)" -lt "$END" ]; do
+            N=$((N + 1)); echo "--- Round $N, $(date -u +%H:%M) UTC"
+            R=0; round || R=$?
+            if [ "$R" = 0 ]; then echo "done=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
+            if [ "$R" = 2 ]; then exit 1; fi
+            sleep 300
+          done
+          echo "No full-size server yet after $N rounds. The next run starts now."
+          echo "again=yes" >> "$GITHUB_OUTPUT"
+
+      - name: Start the next run
+        if: steps.ask.outputs.again == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run server_retry.yml -R "${{ github.repository }}" --ref "${{ github.ref_name }}"
+
+      - name: Switch this workflow off
+        if: steps.ask.outputs.done == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "The server is ready at full size. Switching the retry off."
+          gh workflow disable "Server retry" -R "${{ github.repository }}"
+
+      - name: Remove the sign-in files
+        if: always()
+        run: rm -rf ~/.oci ssh.pub out.json err.txt

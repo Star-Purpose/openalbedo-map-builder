@@ -1,0 +1,41 @@
+name: Build land cover
+
+# One file for the whole world: openalbedo-landcover.pmtiles on the Hugging Face dataset, from
+# ESA WorldCover 2021 (10 m classes from Sentinel-1 and -2, CC BY 4.0), zooms 0 to 9. The map
+# draws it under everything, so desert, forest and fields show where OpenStreetMap has nothing
+# (scripts/build_worldcover_tiles.py). WorldCover does not change, so this runs on demand only.
+# Free: a GitHub runner, under an hour. Needs HF_TOKEN (or HF_TOKEN_ANKITA) and HF_DATASET_REPO.
+
+on:
+  workflow_dispatch:
+
+env:
+  HF_TOKEN: ${{ secrets.HF_TOKEN_ANKITA || secrets.HF_TOKEN }}
+  HF_DATASET_REPO: ${{ secrets.HF_DATASET_REPO || 'openalbedo/openalbedo-world-map' }}
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  landcover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+      - name: Install tippecanoe
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tippecanoe
+          tippecanoe --version
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "rasterio>=1.3,<2" "shapely>=2.0" "requests>=2.31,<3.0" "huggingface_hub>=0.23,<1.0"
+      - name: Build
+        env:
+          TMPDIR: ${{ runner.temp }}
+        run: python scripts/build_worldcover_tiles.py --workers 24
+      - name: Publish
+        run: |
+          python scripts/cloud_publish_hf.py --file data/sovereign_tiles/openalbedo-landcover.pmtiles \
+            --path-in-repo openalbedo-landcover.pmtiles

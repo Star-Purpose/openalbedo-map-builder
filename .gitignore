@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/*.db
+data/*.db.gz
+data/sovereign_tiles/
+data/places_cells/
+data/hf/
+data/map_quality.json
+*.pmtiles
+*.osm.pbf
+*.jar
+*.tif

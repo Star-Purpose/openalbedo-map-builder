@@ -1,0 +1,2556 @@
+{
+ "source": "https://download.geofabrik.de/index-v1-nogeom.json",
+ "saved": "2026-12-09",
+ "regions": [
+  {
+   "id": "africa/algeria/algeria",
+   "slug": "africa-algeria",
+   "pbf_url": "https://download.geofabrik.de/africa/algeria/algeria-latest.osm.pbf"
+  },
+  {
+   "id": "africa/angola/angola",
+   "slug": "africa-angola",
+   "pbf_url": "https://download.geofabrik.de/africa/angola/angola-latest.osm.pbf"
+  },
+  {
+   "id": "africa/benin/benin",
+   "slug": "africa-benin",
+   "pbf_url": "https://download.geofabrik.de/africa/benin/benin-latest.osm.pbf"
+  },
+  {
+   "id": "africa/botswana/botswana",
+   "slug": "africa-botswana",
+   "pbf_url": "https://download.geofabrik.de/africa/botswana/botswana-latest.osm.pbf"
+  },
+  {
+   "id": "africa/burkina-faso/burkina-faso",
+   "slug": "africa-burkina-faso",
+   "pbf_url": "https://download.geofabrik.de/africa/burkina-faso/burkina-faso-latest.osm.pbf"
+  },
+  {
+   "id": "africa/burundi/burundi",
+   "slug": "africa-burundi",
+   "pbf_url": "https://download.geofabrik.de/africa/burundi/burundi-latest.osm.pbf"
+  },
+  {
+   "id": "africa/cameroon/cameroon",
+   "slug": "africa-cameroon",
+   "pbf_url": "https://download.geofabrik.de/africa/cameroon/cameroon-latest.osm.pbf"
+  },
+  {
+   "id": "africa/canary-islands/canary-islands",
+   "slug": "africa-canary-islands",
+   "pbf_url": "https://download.geofabrik.de/africa/canary-islands/canary-islands-latest.osm.pbf"
+  },
+  {
+   "id": "africa/cape-verde/cape-verde",
+   "slug": "africa-cape-verde",
+   "pbf_url": "https://download.geofabrik.de/africa/cape-verde/cape-verde-latest.osm.pbf"
+  },
+  {
+   "id": "africa/central-african-republic/central-african-republic",
+   "slug": "africa-central-african-republic",
+   "pbf_url": "https://download.geofabrik.de/africa/central-african-republic/central-african-republic-latest.osm.pbf"
+  },
+  {
+   "id": "africa/chad/chad",
+   "slug": "africa-chad",
+   "pbf_url": "https://download.geofabrik.de/africa/chad/chad-latest.osm.pbf"
+  },
+  {
+   "id": "africa/comores/comores",
+   "slug": "africa-comores",
+   "pbf_url": "https://download.geofabrik.de/africa/comores/comores-latest.osm.pbf"
+  },
+  {
+   "id": "africa/congo-brazzaville/congo-brazzaville",
+   "slug": "africa-congo-brazzaville",
+   "pbf_url": "https://download.geofabrik.de/africa/congo-brazzaville/congo-brazzaville-latest.osm.pbf"
+  },
+  {
+   "id": "africa/congo-democratic-republic/congo-democratic-republic",
+   "slug": "africa-congo-democratic-republic",
+   "pbf_url": "https://download.geofabrik.de/africa/congo-democratic-republic/congo-democratic-republic-latest.osm.pbf"
+  },
+  {
+   "id": "africa/djibouti/djibouti",
+   "slug": "africa-djibouti",
+   "pbf_url": "https://download.geofabrik.de/africa/djibouti/djibouti-latest.osm.pbf"
+  },
+  {
+   "id": "africa/egypt/egypt",
+   "slug": "africa-egypt",
+   "pbf_url": "https://download.geofabrik.de/africa/egypt/egypt-latest.osm.pbf"
+  },
+  {
+   "id": "africa/equatorial-guinea/equatorial-guinea",
+   "slug": "africa-equatorial-guinea",
+   "pbf_url": "https://download.geofabrik.de/africa/equatorial-guinea/equatorial-guinea-latest.osm.pbf"
+  },
+  {
+   "id": "africa/eritrea/eritrea",
+   "slug": "africa-eritrea",
+   "pbf_url": "https://download.geofabrik.de/africa/eritrea/eritrea-latest.osm.pbf"
+  },
+  {
+   "id": "africa/ethiopia/ethiopia",
+   "slug": "africa-ethiopia",
+   "pbf_url": "https://download.geofabrik.de/africa/ethiopia/ethiopia-latest.osm.pbf"
+  },
+  {
+   "id": "africa/gabon/gabon",
+   "slug": "africa-gabon",
+   "pbf_url": "https://download.geofabrik.de/africa/gabon/gabon-latest.osm.pbf"
+  },
+  {
+   "id": "africa/ghana/ghana",
+   "slug": "africa-ghana",
+   "pbf_url": "https://download.geofabrik.de/africa/ghana/ghana-latest.osm.pbf"
+  },
+  {
+   "id": "africa/guinea-bissau/guinea-bissau",
+   "slug": "africa-guinea-bissau",
+   "pbf_url": "https://download.geofabrik.de/africa/guinea-bissau/guinea-bissau-latest.osm.pbf"
+  },
+  {
+   "id": "africa/guinea/guinea",
+   "slug": "africa-guinea",
+   "pbf_url": "https://download.geofabrik.de/africa/guinea/guinea-latest.osm.pbf"
+  },
+  {
+   "id": "africa/ivory-coast/ivory-coast",
+   "slug": "africa-ivory-coast",
+   "pbf_url": "https://download.geofabrik.de/africa/ivory-coast/ivory-coast-latest.osm.pbf"
+  },
+  {
+   "id": "africa/kenya/kenya",
+   "slug": "africa-kenya",
+   "pbf_url": "https://download.geofabrik.de/africa/kenya/kenya-latest.osm.pbf"
+  },
+  {
+   "id": "africa/lesotho/lesotho",
+   "slug": "africa-lesotho",
+   "pbf_url": "https://download.geofabrik.de/africa/lesotho/lesotho-latest.osm.pbf"
+  },
+  {
+   "id": "africa/liberia/liberia",
+   "slug": "africa-liberia",
+   "pbf_url": "https://download.geofabrik.de/africa/liberia/liberia-latest.osm.pbf"
+  },
+  {
+   "id": "africa/libya/libya",
+   "slug": "africa-libya",
+   "pbf_url": "https://download.geofabrik.de/africa/libya/libya-latest.osm.pbf"
+  },
+  {
+   "id": "africa/madagascar/madagascar",
+   "slug": "africa-madagascar",
+   "pbf_url": "https://download.geofabrik.de/africa/madagascar/madagascar-latest.osm.pbf"
+  },
+  {
+   "id": "africa/malawi/malawi",
+   "slug": "africa-malawi",
+   "pbf_url": "https://download.geofabrik.de/africa/malawi/malawi-latest.osm.pbf"
+  },
+  {
+   "id": "africa/mali/mali",
+   "slug": "africa-mali",
+   "pbf_url": "https://download.geofabrik.de/africa/mali/mali-latest.osm.pbf"
+  },
+  {
+   "id": "africa/mauritania/mauritania",
+   "slug": "africa-mauritania",
+   "pbf_url": "https://download.geofabrik.de/africa/mauritania/mauritania-latest.osm.pbf"
+  },
+  {
+   "id": "africa/mauritius/mauritius",
+   "slug": "africa-mauritius",
+   "pbf_url": "https://download.geofabrik.de/africa/mauritius/mauritius-latest.osm.pbf"
+  },
+  {
+   "id": "africa/morocco/morocco",
+   "slug": "africa-morocco",
+   "pbf_url": "https://download.geofabrik.de/africa/morocco/morocco-latest.osm.pbf"
+  },
+  {
+   "id": "africa/mozambique/mozambique",
+   "slug": "africa-mozambique",
+   "pbf_url": "https://download.geofabrik.de/africa/mozambique/mozambique-latest.osm.pbf"
+  },
+  {
+   "id": "africa/namibia/namibia",
+   "slug": "africa-namibia",
+   "pbf_url": "https://download.geofabrik.de/africa/namibia/namibia-latest.osm.pbf"
+  },
+  {
+   "id": "africa/niger/niger",
+   "slug": "africa-niger",
+   "pbf_url": "https://download.geofabrik.de/africa/niger/niger-latest.osm.pbf"
+  },
+  {
+   "id": "africa/nigeria/nigeria",
+   "slug": "africa-nigeria",
+   "pbf_url": "https://download.geofabrik.de/africa/nigeria/nigeria-latest.osm.pbf"
+  },
+  {
+   "id": "africa/rwanda/rwanda",
+   "slug": "africa-rwanda",
+   "pbf_url": "https://download.geofabrik.de/africa/rwanda/rwanda-latest.osm.pbf"
+  },
+  {
+   "id": "africa/saint-helena-ascension-and-tristan-da-cunha/saint-helena-ascension-and-tristan-da-cunha",
+   "slug": "africa-saint-helena-ascension-and-tristan-da-cunha",
+   "pbf_url": "https://download.geofabrik.de/africa/saint-helena-ascension-and-tristan-da-cunha/saint-helena-ascension-and-tristan-da-cunha-latest.osm.pbf"
+  },
+  {
+   "id": "africa/sao-tome-and-principe/sao-tome-and-principe",
+   "slug": "africa-sao-tome-and-principe",
+   "pbf_url": "https://download.geofabrik.de/africa/sao-tome-and-principe/sao-tome-and-principe-latest.osm.pbf"
+  },
+  {
+   "id": "africa/senegal-and-gambia/senegal-and-gambia",
+   "slug": "africa-senegal-and-gambia",
+   "pbf_url": "https://download.geofabrik.de/africa/senegal-and-gambia/senegal-and-gambia-latest.osm.pbf"
+  },
+  {
+   "id": "africa/seychelles/seychelles",
+   "slug": "africa-seychelles",
+   "pbf_url": "https://download.geofabrik.de/africa/seychelles/seychelles-latest.osm.pbf"
+  },
+  {
+   "id": "africa/sierra-leone/sierra-leone",
+   "slug": "africa-sierra-leone",
+   "pbf_url": "https://download.geofabrik.de/africa/sierra-leone/sierra-leone-latest.osm.pbf"
+  },
+  {
+   "id": "africa/somalia/somalia",
+   "slug": "africa-somalia",
+   "pbf_url": "https://download.geofabrik.de/africa/somalia/somalia-latest.osm.pbf"
+  },
+  {
+   "id": "africa/south-africa-and-lesotho/south-africa-and-lesotho",
+   "slug": "africa-south-africa-and-lesotho",
+   "pbf_url": "https://download.geofabrik.de/africa/south-africa-and-lesotho/south-africa-and-lesotho-latest.osm.pbf"
+  },
+  {
+   "id": "africa/south-sudan/south-sudan",
+   "slug": "africa-south-sudan",
+   "pbf_url": "https://download.geofabrik.de/africa/south-sudan/south-sudan-latest.osm.pbf"
+  },
+  {
+   "id": "africa/sudan/sudan",
+   "slug": "africa-sudan",
+   "pbf_url": "https://download.geofabrik.de/africa/sudan/sudan-latest.osm.pbf"
+  },
+  {
+   "id": "africa/swaziland/swaziland",
+   "slug": "africa-swaziland",
+   "pbf_url": "https://download.geofabrik.de/africa/swaziland/swaziland-latest.osm.pbf"
+  },
+  {
+   "id": "africa/tanzania/tanzania",
+   "slug": "africa-tanzania",
+   "pbf_url": "https://download.geofabrik.de/africa/tanzania/tanzania-latest.osm.pbf"
+  },
+  {
+   "id": "africa/togo/togo",
+   "slug": "africa-togo",
+   "pbf_url": "https://download.geofabrik.de/africa/togo/togo-latest.osm.pbf"
+  },
+  {
+   "id": "africa/tunisia/tunisia",
+   "slug": "africa-tunisia",
+   "pbf_url": "https://download.geofabrik.de/africa/tunisia/tunisia-latest.osm.pbf"
+  },
+  {
+   "id": "africa/uganda/uganda",
+   "slug": "africa-uganda",
+   "pbf_url": "https://download.geofabrik.de/africa/uganda/uganda-latest.osm.pbf"
+  },
+  {
+   "id": "africa/zambia/zambia",
+   "slug": "africa-zambia",
+   "pbf_url": "https://download.geofabrik.de/africa/zambia/zambia-latest.osm.pbf"
+  },
+  {
+   "id": "africa/zimbabwe/zimbabwe",
+   "slug": "africa-zimbabwe",
+   "pbf_url": "https://download.geofabrik.de/africa/zimbabwe/zimbabwe-latest.osm.pbf"
+  },
+  {
+   "id": "asia/afghanistan/afghanistan",
+   "slug": "asia-afghanistan",
+   "pbf_url": "https://download.geofabrik.de/asia/afghanistan/afghanistan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/armenia/armenia",
+   "slug": "asia-armenia",
+   "pbf_url": "https://download.geofabrik.de/asia/armenia/armenia-latest.osm.pbf"
+  },
+  {
+   "id": "asia/azerbaijan/azerbaijan",
+   "slug": "asia-azerbaijan",
+   "pbf_url": "https://download.geofabrik.de/asia/azerbaijan/azerbaijan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/bangladesh/bangladesh",
+   "slug": "asia-bangladesh",
+   "pbf_url": "https://download.geofabrik.de/asia/bangladesh/bangladesh-latest.osm.pbf"
+  },
+  {
+   "id": "asia/bhutan/bhutan",
+   "slug": "asia-bhutan",
+   "pbf_url": "https://download.geofabrik.de/asia/bhutan/bhutan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/cambodia/cambodia",
+   "slug": "asia-cambodia",
+   "pbf_url": "https://download.geofabrik.de/asia/cambodia/cambodia-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/anhui/anhui",
+   "slug": "asia-china-anhui",
+   "pbf_url": "https://download.geofabrik.de/asia/china/anhui/anhui-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/beijing/beijing",
+   "slug": "asia-china-beijing",
+   "pbf_url": "https://download.geofabrik.de/asia/china/beijing/beijing-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/chongqing/chongqing",
+   "slug": "asia-china-chongqing",
+   "pbf_url": "https://download.geofabrik.de/asia/china/chongqing/chongqing-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/fujian/fujian",
+   "slug": "asia-china-fujian",
+   "pbf_url": "https://download.geofabrik.de/asia/china/fujian/fujian-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/gansu/gansu",
+   "slug": "asia-china-gansu",
+   "pbf_url": "https://download.geofabrik.de/asia/china/gansu/gansu-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/guangdong/guangdong",
+   "slug": "asia-china-guangdong",
+   "pbf_url": "https://download.geofabrik.de/asia/china/guangdong/guangdong-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/guangxi/guangxi",
+   "slug": "asia-china-guangxi",
+   "pbf_url": "https://download.geofabrik.de/asia/china/guangxi/guangxi-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/guizhou/guizhou",
+   "slug": "asia-china-guizhou",
+   "pbf_url": "https://download.geofabrik.de/asia/china/guizhou/guizhou-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/hainan/hainan",
+   "slug": "asia-china-hainan",
+   "pbf_url": "https://download.geofabrik.de/asia/china/hainan/hainan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/hebei/hebei",
+   "slug": "asia-china-hebei",
+   "pbf_url": "https://download.geofabrik.de/asia/china/hebei/hebei-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/heilongjiang/heilongjiang",
+   "slug": "asia-china-heilongjiang",
+   "pbf_url": "https://download.geofabrik.de/asia/china/heilongjiang/heilongjiang-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/henan/henan",
+   "slug": "asia-china-henan",
+   "pbf_url": "https://download.geofabrik.de/asia/china/henan/henan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/hong-kong/hong-kong",
+   "slug": "asia-china-hong-kong",
+   "pbf_url": "https://download.geofabrik.de/asia/china/hong-kong/hong-kong-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/hubei/hubei",
+   "slug": "asia-china-hubei",
+   "pbf_url": "https://download.geofabrik.de/asia/china/hubei/hubei-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/hunan/hunan",
+   "slug": "asia-china-hunan",
+   "pbf_url": "https://download.geofabrik.de/asia/china/hunan/hunan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/inner-mongolia/inner-mongolia",
+   "slug": "asia-china-inner-mongolia",
+   "pbf_url": "https://download.geofabrik.de/asia/china/inner-mongolia/inner-mongolia-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/jiangsu/jiangsu",
+   "slug": "asia-china-jiangsu",
+   "pbf_url": "https://download.geofabrik.de/asia/china/jiangsu/jiangsu-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/jiangxi/jiangxi",
+   "slug": "asia-china-jiangxi",
+   "pbf_url": "https://download.geofabrik.de/asia/china/jiangxi/jiangxi-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/jilin/jilin",
+   "slug": "asia-china-jilin",
+   "pbf_url": "https://download.geofabrik.de/asia/china/jilin/jilin-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/liaoning/liaoning",
+   "slug": "asia-china-liaoning",
+   "pbf_url": "https://download.geofabrik.de/asia/china/liaoning/liaoning-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/macau/macau",
+   "slug": "asia-china-macau",
+   "pbf_url": "https://download.geofabrik.de/asia/china/macau/macau-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/ningxia/ningxia",
+   "slug": "asia-china-ningxia",
+   "pbf_url": "https://download.geofabrik.de/asia/china/ningxia/ningxia-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/qinghai/qinghai",
+   "slug": "asia-china-qinghai",
+   "pbf_url": "https://download.geofabrik.de/asia/china/qinghai/qinghai-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/shaanxi/shaanxi",
+   "slug": "asia-china-shaanxi",
+   "pbf_url": "https://download.geofabrik.de/asia/china/shaanxi/shaanxi-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/shandong/shandong",
+   "slug": "asia-china-shandong",
+   "pbf_url": "https://download.geofabrik.de/asia/china/shandong/shandong-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/shanghai/shanghai",
+   "slug": "asia-china-shanghai",
+   "pbf_url": "https://download.geofabrik.de/asia/china/shanghai/shanghai-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/shanxi/shanxi",
+   "slug": "asia-china-shanxi",
+   "pbf_url": "https://download.geofabrik.de/asia/china/shanxi/shanxi-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/sichuan/sichuan",
+   "slug": "asia-china-sichuan",
+   "pbf_url": "https://download.geofabrik.de/asia/china/sichuan/sichuan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/tianjin/tianjin",
+   "slug": "asia-china-tianjin",
+   "pbf_url": "https://download.geofabrik.de/asia/china/tianjin/tianjin-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/tibet/tibet",
+   "slug": "asia-china-tibet",
+   "pbf_url": "https://download.geofabrik.de/asia/china/tibet/tibet-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/xinjiang/xinjiang",
+   "slug": "asia-china-xinjiang",
+   "pbf_url": "https://download.geofabrik.de/asia/china/xinjiang/xinjiang-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/yunnan/yunnan",
+   "slug": "asia-china-yunnan",
+   "pbf_url": "https://download.geofabrik.de/asia/china/yunnan/yunnan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/china/zhejiang/zhejiang",
+   "slug": "asia-china-zhejiang",
+   "pbf_url": "https://download.geofabrik.de/asia/china/zhejiang/zhejiang-latest.osm.pbf"
+  },
+  {
+   "id": "asia/east-timor/east-timor",
+   "slug": "asia-east-timor",
+   "pbf_url": "https://download.geofabrik.de/asia/east-timor/east-timor-latest.osm.pbf"
+  },
+  {
+   "id": "asia/gcc-states/gcc-states",
+   "slug": "asia-gcc-states",
+   "pbf_url": "https://download.geofabrik.de/asia/gcc-states/gcc-states-latest.osm.pbf"
+  },
+  {
+   "id": "asia/india/central-zone/central-zone",
+   "slug": "asia-india-central-zone",
+   "pbf_url": "https://download.geofabrik.de/asia/india/central-zone/central-zone-latest.osm.pbf"
+  },
+  {
+   "id": "asia/india/eastern-zone/eastern-zone",
+   "slug": "asia-india-eastern-zone",
+   "pbf_url": "https://download.geofabrik.de/asia/india/eastern-zone/eastern-zone-latest.osm.pbf"
+  },
+  {
+   "id": "asia/india/north-eastern-zone/north-eastern-zone",
+   "slug": "asia-india-north-eastern-zone",
+   "pbf_url": "https://download.geofabrik.de/asia/india/north-eastern-zone/north-eastern-zone-latest.osm.pbf"
+  },
+  {
+   "id": "asia/india/northern-zone/northern-zone",
+   "slug": "asia-india-northern-zone",
+   "pbf_url": "https://download.geofabrik.de/asia/india/northern-zone/northern-zone-latest.osm.pbf"
+  },
+  {
+   "id": "asia/india/southern-zone/southern-zone",
+   "slug": "asia-india-southern-zone",
+   "pbf_url": "https://download.geofabrik.de/asia/india/southern-zone/southern-zone-latest.osm.pbf"
+  },
+  {
+   "id": "asia/india/western-zone/western-zone",
+   "slug": "asia-india-western-zone",
+   "pbf_url": "https://download.geofabrik.de/asia/india/western-zone/western-zone-latest.osm.pbf"
+  },
+  {
+   "id": "asia/indonesia/java/java",
+   "slug": "asia-indonesia-java",
+   "pbf_url": "https://download.geofabrik.de/asia/indonesia/java/java-latest.osm.pbf"
+  },
+  {
+   "id": "asia/indonesia/kalimantan/kalimantan",
+   "slug": "asia-indonesia-kalimantan",
+   "pbf_url": "https://download.geofabrik.de/asia/indonesia/kalimantan/kalimantan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/indonesia/maluku/maluku",
+   "slug": "asia-indonesia-maluku",
+   "pbf_url": "https://download.geofabrik.de/asia/indonesia/maluku/maluku-latest.osm.pbf"
+  },
+  {
+   "id": "asia/indonesia/nusa-tenggara/nusa-tenggara",
+   "slug": "asia-indonesia-nusa-tenggara",
+   "pbf_url": "https://download.geofabrik.de/asia/indonesia/nusa-tenggara/nusa-tenggara-latest.osm.pbf"
+  },
+  {
+   "id": "asia/indonesia/papua/papua",
+   "slug": "asia-indonesia-papua",
+   "pbf_url": "https://download.geofabrik.de/asia/indonesia/papua/papua-latest.osm.pbf"
+  },
+  {
+   "id": "asia/indonesia/sulawesi/sulawesi",
+   "slug": "asia-indonesia-sulawesi",
+   "pbf_url": "https://download.geofabrik.de/asia/indonesia/sulawesi/sulawesi-latest.osm.pbf"
+  },
+  {
+   "id": "asia/indonesia/sumatra/sumatra",
+   "slug": "asia-indonesia-sumatra",
+   "pbf_url": "https://download.geofabrik.de/asia/indonesia/sumatra/sumatra-latest.osm.pbf"
+  },
+  {
+   "id": "asia/iran/iran",
+   "slug": "asia-iran",
+   "pbf_url": "https://download.geofabrik.de/asia/iran/iran-latest.osm.pbf"
+  },
+  {
+   "id": "asia/iraq/iraq",
+   "slug": "asia-iraq",
+   "pbf_url": "https://download.geofabrik.de/asia/iraq/iraq-latest.osm.pbf"
+  },
+  {
+   "id": "asia/israel-and-palestine/israel-and-palestine",
+   "slug": "asia-israel-and-palestine",
+   "pbf_url": "https://download.geofabrik.de/asia/israel-and-palestine/israel-and-palestine-latest.osm.pbf"
+  },
+  {
+   "id": "asia/japan/chubu/chubu",
+   "slug": "asia-japan-chubu",
+   "pbf_url": "https://download.geofabrik.de/asia/japan/chubu/chubu-latest.osm.pbf"
+  },
+  {
+   "id": "asia/japan/chugoku/chugoku",
+   "slug": "asia-japan-chugoku",
+   "pbf_url": "https://download.geofabrik.de/asia/japan/chugoku/chugoku-latest.osm.pbf"
+  },
+  {
+   "id": "asia/japan/hokkaido/hokkaido",
+   "slug": "asia-japan-hokkaido",
+   "pbf_url": "https://download.geofabrik.de/asia/japan/hokkaido/hokkaido-latest.osm.pbf"
+  },
+  {
+   "id": "asia/japan/kansai/kansai",
+   "slug": "asia-japan-kansai",
+   "pbf_url": "https://download.geofabrik.de/asia/japan/kansai/kansai-latest.osm.pbf"
+  },
+  {
+   "id": "asia/japan/kanto/kanto",
+   "slug": "asia-japan-kanto",
+   "pbf_url": "https://download.geofabrik.de/asia/japan/kanto/kanto-latest.osm.pbf"
+  },
+  {
+   "id": "asia/japan/kyushu/kyushu",
+   "slug": "asia-japan-kyushu",
+   "pbf_url": "https://download.geofabrik.de/asia/japan/kyushu/kyushu-latest.osm.pbf"
+  },
+  {
+   "id": "asia/japan/shikoku/shikoku",
+   "slug": "asia-japan-shikoku",
+   "pbf_url": "https://download.geofabrik.de/asia/japan/shikoku/shikoku-latest.osm.pbf"
+  },
+  {
+   "id": "asia/japan/tohoku/tohoku",
+   "slug": "asia-japan-tohoku",
+   "pbf_url": "https://download.geofabrik.de/asia/japan/tohoku/tohoku-latest.osm.pbf"
+  },
+  {
+   "id": "asia/jordan/jordan",
+   "slug": "asia-jordan",
+   "pbf_url": "https://download.geofabrik.de/asia/jordan/jordan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/kazakhstan/kazakhstan",
+   "slug": "asia-kazakhstan",
+   "pbf_url": "https://download.geofabrik.de/asia/kazakhstan/kazakhstan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/kyrgyzstan/kyrgyzstan",
+   "slug": "asia-kyrgyzstan",
+   "pbf_url": "https://download.geofabrik.de/asia/kyrgyzstan/kyrgyzstan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/laos/laos",
+   "slug": "asia-laos",
+   "pbf_url": "https://download.geofabrik.de/asia/laos/laos-latest.osm.pbf"
+  },
+  {
+   "id": "asia/lebanon/lebanon",
+   "slug": "asia-lebanon",
+   "pbf_url": "https://download.geofabrik.de/asia/lebanon/lebanon-latest.osm.pbf"
+  },
+  {
+   "id": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "slug": "asia-malaysia-singapore-brunei",
+   "pbf_url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei/malaysia-singapore-brunei-latest.osm.pbf"
+  },
+  {
+   "id": "asia/maldives/maldives",
+   "slug": "asia-maldives",
+   "pbf_url": "https://download.geofabrik.de/asia/maldives/maldives-latest.osm.pbf"
+  },
+  {
+   "id": "asia/mongolia/mongolia",
+   "slug": "asia-mongolia",
+   "pbf_url": "https://download.geofabrik.de/asia/mongolia/mongolia-latest.osm.pbf"
+  },
+  {
+   "id": "asia/myanmar/myanmar",
+   "slug": "asia-myanmar",
+   "pbf_url": "https://download.geofabrik.de/asia/myanmar/myanmar-latest.osm.pbf"
+  },
+  {
+   "id": "asia/nepal/nepal",
+   "slug": "asia-nepal",
+   "pbf_url": "https://download.geofabrik.de/asia/nepal/nepal-latest.osm.pbf"
+  },
+  {
+   "id": "asia/north-korea/north-korea",
+   "slug": "asia-north-korea",
+   "pbf_url": "https://download.geofabrik.de/asia/north-korea/north-korea-latest.osm.pbf"
+  },
+  {
+   "id": "asia/pakistan/pakistan",
+   "slug": "asia-pakistan",
+   "pbf_url": "https://download.geofabrik.de/asia/pakistan/pakistan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/philippines/philippines",
+   "slug": "asia-philippines",
+   "pbf_url": "https://download.geofabrik.de/asia/philippines/philippines-latest.osm.pbf"
+  },
+  {
+   "id": "asia/south-korea/south-korea",
+   "slug": "asia-south-korea",
+   "pbf_url": "https://download.geofabrik.de/asia/south-korea/south-korea-latest.osm.pbf"
+  },
+  {
+   "id": "asia/sri-lanka/sri-lanka",
+   "slug": "asia-sri-lanka",
+   "pbf_url": "https://download.geofabrik.de/asia/sri-lanka/sri-lanka-latest.osm.pbf"
+  },
+  {
+   "id": "asia/syria/syria",
+   "slug": "asia-syria",
+   "pbf_url": "https://download.geofabrik.de/asia/syria/syria-latest.osm.pbf"
+  },
+  {
+   "id": "asia/taiwan/taiwan",
+   "slug": "asia-taiwan",
+   "pbf_url": "https://download.geofabrik.de/asia/taiwan/taiwan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/tajikistan/tajikistan",
+   "slug": "asia-tajikistan",
+   "pbf_url": "https://download.geofabrik.de/asia/tajikistan/tajikistan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/thailand/thailand",
+   "slug": "asia-thailand",
+   "pbf_url": "https://download.geofabrik.de/asia/thailand/thailand-latest.osm.pbf"
+  },
+  {
+   "id": "asia/turkmenistan/turkmenistan",
+   "slug": "asia-turkmenistan",
+   "pbf_url": "https://download.geofabrik.de/asia/turkmenistan/turkmenistan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/uzbekistan/uzbekistan",
+   "slug": "asia-uzbekistan",
+   "pbf_url": "https://download.geofabrik.de/asia/uzbekistan/uzbekistan-latest.osm.pbf"
+  },
+  {
+   "id": "asia/vietnam/vietnam",
+   "slug": "asia-vietnam",
+   "pbf_url": "https://download.geofabrik.de/asia/vietnam/vietnam-latest.osm.pbf"
+  },
+  {
+   "id": "asia/yemen/yemen",
+   "slug": "asia-yemen",
+   "pbf_url": "https://download.geofabrik.de/asia/yemen/yemen-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/american-oceania/american-oceania",
+   "slug": "australia-oceania-american-oceania",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/american-oceania/american-oceania-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/act/act",
+   "slug": "australia-oceania-australia-act",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/act/act-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/ashmore-cartier/ashmore-cartier",
+   "slug": "australia-oceania-australia-ashmore-cartier",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/ashmore-cartier/ashmore-cartier-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/christmas-island/christmas-island",
+   "slug": "australia-oceania-australia-christmas-island",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/christmas-island/christmas-island-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/cocos-islands/cocos-islands",
+   "slug": "australia-oceania-australia-cocos-islands",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/cocos-islands/cocos-islands-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/coral-sea-islands/coral-sea-islands",
+   "slug": "australia-oceania-australia-coral-sea-islands",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/coral-sea-islands/coral-sea-islands-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/heard-mcdonald/heard-mcdonald",
+   "slug": "australia-oceania-australia-heard-mcdonald",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/heard-mcdonald/heard-mcdonald-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/new-south-wales/new-south-wales",
+   "slug": "australia-oceania-australia-new-south-wales",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/new-south-wales/new-south-wales-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/norfolk-island/norfolk-island",
+   "slug": "australia-oceania-australia-norfolk-island",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/norfolk-island/norfolk-island-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/northern-territory/northern-territory",
+   "slug": "australia-oceania-australia-northern-territory",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/northern-territory/northern-territory-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/queensland/queensland",
+   "slug": "australia-oceania-australia-queensland",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/queensland/queensland-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/south-australia/south-australia",
+   "slug": "australia-oceania-australia-south-australia",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/south-australia/south-australia-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/tasmania/tasmania",
+   "slug": "australia-oceania-australia-tasmania",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/tasmania/tasmania-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/victoria/victoria",
+   "slug": "australia-oceania-australia-victoria",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/victoria/victoria-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/australia/western-australia/western-australia",
+   "slug": "australia-oceania-australia-western-australia",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/australia/western-australia/western-australia-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/cook-islands/cook-islands",
+   "slug": "australia-oceania-cook-islands",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/cook-islands/cook-islands-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/fiji/fiji",
+   "slug": "australia-oceania-fiji",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/fiji/fiji-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/ile-de-clipperton/ile-de-clipperton",
+   "slug": "australia-oceania-ile-de-clipperton",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/ile-de-clipperton/ile-de-clipperton-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/kiribati/kiribati",
+   "slug": "australia-oceania-kiribati",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/kiribati/kiribati-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/marshall-islands/marshall-islands",
+   "slug": "australia-oceania-marshall-islands",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/marshall-islands/marshall-islands-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/micronesia/micronesia",
+   "slug": "australia-oceania-micronesia",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/micronesia/micronesia-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/nauru/nauru",
+   "slug": "australia-oceania-nauru",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/new-caledonia/new-caledonia",
+   "slug": "australia-oceania-new-caledonia",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/new-caledonia/new-caledonia-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/new-zealand/new-zealand",
+   "slug": "australia-oceania-new-zealand",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/niue/niue",
+   "slug": "australia-oceania-niue",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/niue/niue-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/palau/palau",
+   "slug": "australia-oceania-palau",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/palau/palau-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/papua-new-guinea/papua-new-guinea",
+   "slug": "australia-oceania-papua-new-guinea",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/papua-new-guinea/papua-new-guinea-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/pitcairn-islands/pitcairn-islands",
+   "slug": "australia-oceania-pitcairn-islands",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/pitcairn-islands/pitcairn-islands-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/polynesie-francaise/polynesie-francaise",
+   "slug": "australia-oceania-polynesie-francaise",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/polynesie-francaise/polynesie-francaise-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/samoa/samoa",
+   "slug": "australia-oceania-samoa",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/samoa/samoa-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/solomon-islands/solomon-islands",
+   "slug": "australia-oceania-solomon-islands",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/solomon-islands/solomon-islands-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/tokelau/tokelau",
+   "slug": "australia-oceania-tokelau",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/tokelau/tokelau-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/tonga/tonga",
+   "slug": "australia-oceania-tonga",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/tonga/tonga-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/tuvalu/tuvalu",
+   "slug": "australia-oceania-tuvalu",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/tuvalu/tuvalu-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/vanuatu/vanuatu",
+   "slug": "australia-oceania-vanuatu",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/vanuatu/vanuatu-latest.osm.pbf"
+  },
+  {
+   "id": "australia-oceania/wallis-et-futuna/wallis-et-futuna",
+   "slug": "australia-oceania-wallis-et-futuna",
+   "pbf_url": "https://download.geofabrik.de/australia-oceania/wallis-et-futuna/wallis-et-futuna-latest.osm.pbf"
+  },
+  {
+   "id": "central-america/bahamas/bahamas",
+   "slug": "central-america-bahamas",
+   "pbf_url": "https://download.geofabrik.de/central-america/bahamas/bahamas-latest.osm.pbf"
+  },
+  {
+   "id": "central-america/belize/belize",
+   "slug": "central-america-belize",
+   "pbf_url": "https://download.geofabrik.de/central-america/belize/belize-latest.osm.pbf"
+  },
+  {
+   "id": "central-america/costa-rica/costa-rica",
+   "slug": "central-america-costa-rica",
+   "pbf_url": "https://download.geofabrik.de/central-america/costa-rica/costa-rica-latest.osm.pbf"
+  },
+  {
+   "id": "central-america/cuba/cuba",
+   "slug": "central-america-cuba",
+   "pbf_url": "https://download.geofabrik.de/central-america/cuba/cuba-latest.osm.pbf"
+  },
+  {
+   "id": "central-america/el-salvador/el-salvador",
+   "slug": "central-america-el-salvador",
+   "pbf_url": "https://download.geofabrik.de/central-america/el-salvador/el-salvador-latest.osm.pbf"
+  },
+  {
+   "id": "central-america/guatemala/guatemala",
+   "slug": "central-america-guatemala",
+   "pbf_url": "https://download.geofabrik.de/central-america/guatemala/guatemala-latest.osm.pbf"
+  },
+  {
+   "id": "central-america/haiti-and-domrep/haiti-and-domrep",
+   "slug": "central-america-haiti-and-domrep",
+   "pbf_url": "https://download.geofabrik.de/central-america/haiti-and-domrep/haiti-and-domrep-latest.osm.pbf"
+  },
+  {
+   "id": "central-america/honduras/honduras",
+   "slug": "central-america-honduras",
+   "pbf_url": "https://download.geofabrik.de/central-america/honduras/honduras-latest.osm.pbf"
+  },
+  {
+   "id": "central-america/jamaica/jamaica",
+   "slug": "central-america-jamaica",
+   "pbf_url": "https://download.geofabrik.de/central-america/jamaica/jamaica-latest.osm.pbf"
+  },
+  {
+   "id": "central-america/nicaragua/nicaragua",
+   "slug": "central-america-nicaragua",
+   "pbf_url": "https://download.geofabrik.de/central-america/nicaragua/nicaragua-latest.osm.pbf"
+  },
+  {
+   "id": "central-america/panama/panama",
+   "slug": "central-america-panama",
+   "pbf_url": "https://download.geofabrik.de/central-america/panama/panama-latest.osm.pbf"
+  },
+  {
+   "id": "europe/albania/albania",
+   "slug": "europe-albania",
+   "pbf_url": "https://download.geofabrik.de/europe/albania/albania-latest.osm.pbf"
+  },
+  {
+   "id": "europe/andorra/andorra",
+   "slug": "europe-andorra",
+   "pbf_url": "https://download.geofabrik.de/europe/andorra/andorra-latest.osm.pbf"
+  },
+  {
+   "id": "europe/austria/austria",
+   "slug": "europe-austria",
+   "pbf_url": "https://download.geofabrik.de/europe/austria/austria-latest.osm.pbf"
+  },
+  {
+   "id": "europe/azores/azores",
+   "slug": "europe-azores",
+   "pbf_url": "https://download.geofabrik.de/europe/azores/azores-latest.osm.pbf"
+  },
+  {
+   "id": "europe/belarus/belarus",
+   "slug": "europe-belarus",
+   "pbf_url": "https://download.geofabrik.de/europe/belarus/belarus-latest.osm.pbf"
+  },
+  {
+   "id": "europe/belgium/belgium",
+   "slug": "europe-belgium",
+   "pbf_url": "https://download.geofabrik.de/europe/belgium/belgium-latest.osm.pbf"
+  },
+  {
+   "id": "europe/bosnia-herzegovina/bosnia-herzegovina",
+   "slug": "europe-bosnia-herzegovina",
+   "pbf_url": "https://download.geofabrik.de/europe/bosnia-herzegovina/bosnia-herzegovina-latest.osm.pbf"
+  },
+  {
+   "id": "europe/bulgaria/bulgaria",
+   "slug": "europe-bulgaria",
+   "pbf_url": "https://download.geofabrik.de/europe/bulgaria/bulgaria-latest.osm.pbf"
+  },
+  {
+   "id": "europe/croatia/croatia",
+   "slug": "europe-croatia",
+   "pbf_url": "https://download.geofabrik.de/europe/croatia/croatia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/cyprus/cyprus",
+   "slug": "europe-cyprus",
+   "pbf_url": "https://download.geofabrik.de/europe/cyprus/cyprus-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/jihocesky/jihocesky",
+   "slug": "europe-czech-republic-jihocesky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/jihocesky/jihocesky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/jihomoravsky/jihomoravsky",
+   "slug": "europe-czech-republic-jihomoravsky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/jihomoravsky/jihomoravsky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/karlovarsky/karlovarsky",
+   "slug": "europe-czech-republic-karlovarsky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/karlovarsky/karlovarsky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/kralovehradecky/kralovehradecky",
+   "slug": "europe-czech-republic-kralovehradecky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/kralovehradecky/kralovehradecky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/liberecky/liberecky",
+   "slug": "europe-czech-republic-liberecky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/liberecky/liberecky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/moravskoslezky/moravskoslezky",
+   "slug": "europe-czech-republic-moravskoslezky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/moravskoslezky/moravskoslezky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/olomoucky/olomoucky",
+   "slug": "europe-czech-republic-olomoucky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/olomoucky/olomoucky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/pardubicky/pardubicky",
+   "slug": "europe-czech-republic-pardubicky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/pardubicky/pardubicky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/plzensky/plzensky",
+   "slug": "europe-czech-republic-plzensky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/plzensky/plzensky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/praha/praha",
+   "slug": "europe-czech-republic-praha",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/praha/praha-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/stredocesky/stredocesky",
+   "slug": "europe-czech-republic-stredocesky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/stredocesky/stredocesky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/ustecky/ustecky",
+   "slug": "europe-czech-republic-ustecky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/ustecky/ustecky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/vysocina/vysocina",
+   "slug": "europe-czech-republic-vysocina",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/vysocina/vysocina-latest.osm.pbf"
+  },
+  {
+   "id": "europe/czech-republic/zlinsky/zlinsky",
+   "slug": "europe-czech-republic-zlinsky",
+   "pbf_url": "https://download.geofabrik.de/europe/czech-republic/zlinsky/zlinsky-latest.osm.pbf"
+  },
+  {
+   "id": "europe/denmark/denmark",
+   "slug": "europe-denmark",
+   "pbf_url": "https://download.geofabrik.de/europe/denmark/denmark-latest.osm.pbf"
+  },
+  {
+   "id": "europe/estonia/estonia",
+   "slug": "europe-estonia",
+   "pbf_url": "https://download.geofabrik.de/europe/estonia/estonia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/faroe-islands/faroe-islands",
+   "slug": "europe-faroe-islands",
+   "pbf_url": "https://download.geofabrik.de/europe/faroe-islands/faroe-islands-latest.osm.pbf"
+  },
+  {
+   "id": "europe/finland/finland",
+   "slug": "europe-finland",
+   "pbf_url": "https://download.geofabrik.de/europe/finland/finland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/alsace/alsace",
+   "slug": "europe-france-alsace",
+   "pbf_url": "https://download.geofabrik.de/europe/france/alsace/alsace-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/aquitaine/aquitaine",
+   "slug": "europe-france-aquitaine",
+   "pbf_url": "https://download.geofabrik.de/europe/france/aquitaine/aquitaine-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/auvergne/auvergne",
+   "slug": "europe-france-auvergne",
+   "pbf_url": "https://download.geofabrik.de/europe/france/auvergne/auvergne-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/basse-normandie/basse-normandie",
+   "slug": "europe-france-basse-normandie",
+   "pbf_url": "https://download.geofabrik.de/europe/france/basse-normandie/basse-normandie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/bourgogne/bourgogne",
+   "slug": "europe-france-bourgogne",
+   "pbf_url": "https://download.geofabrik.de/europe/france/bourgogne/bourgogne-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/bretagne/bretagne",
+   "slug": "europe-france-bretagne",
+   "pbf_url": "https://download.geofabrik.de/europe/france/bretagne/bretagne-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/centre/centre",
+   "slug": "europe-france-centre",
+   "pbf_url": "https://download.geofabrik.de/europe/france/centre/centre-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/champagne-ardenne/champagne-ardenne",
+   "slug": "europe-france-champagne-ardenne",
+   "pbf_url": "https://download.geofabrik.de/europe/france/champagne-ardenne/champagne-ardenne-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/corse/corse",
+   "slug": "europe-france-corse",
+   "pbf_url": "https://download.geofabrik.de/europe/france/corse/corse-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/franche-comte/franche-comte",
+   "slug": "europe-france-franche-comte",
+   "pbf_url": "https://download.geofabrik.de/europe/france/franche-comte/franche-comte-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/guadeloupe/guadeloupe",
+   "slug": "europe-france-guadeloupe",
+   "pbf_url": "https://download.geofabrik.de/europe/france/guadeloupe/guadeloupe-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/guyane/guyane",
+   "slug": "europe-france-guyane",
+   "pbf_url": "https://download.geofabrik.de/europe/france/guyane/guyane-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/haute-normandie/haute-normandie",
+   "slug": "europe-france-haute-normandie",
+   "pbf_url": "https://download.geofabrik.de/europe/france/haute-normandie/haute-normandie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/ile-de-france/ile-de-france",
+   "slug": "europe-france-ile-de-france",
+   "pbf_url": "https://download.geofabrik.de/europe/france/ile-de-france/ile-de-france-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/languedoc-roussillon/languedoc-roussillon",
+   "slug": "europe-france-languedoc-roussillon",
+   "pbf_url": "https://download.geofabrik.de/europe/france/languedoc-roussillon/languedoc-roussillon-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/limousin/limousin",
+   "slug": "europe-france-limousin",
+   "pbf_url": "https://download.geofabrik.de/europe/france/limousin/limousin-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/lorraine/lorraine",
+   "slug": "europe-france-lorraine",
+   "pbf_url": "https://download.geofabrik.de/europe/france/lorraine/lorraine-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/martinique/martinique",
+   "slug": "europe-france-martinique",
+   "pbf_url": "https://download.geofabrik.de/europe/france/martinique/martinique-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/mayotte/mayotte",
+   "slug": "europe-france-mayotte",
+   "pbf_url": "https://download.geofabrik.de/europe/france/mayotte/mayotte-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/midi-pyrenees/midi-pyrenees",
+   "slug": "europe-france-midi-pyrenees",
+   "pbf_url": "https://download.geofabrik.de/europe/france/midi-pyrenees/midi-pyrenees-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/nord-pas-de-calais/nord-pas-de-calais",
+   "slug": "europe-france-nord-pas-de-calais",
+   "pbf_url": "https://download.geofabrik.de/europe/france/nord-pas-de-calais/nord-pas-de-calais-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/pays-de-la-loire/pays-de-la-loire",
+   "slug": "europe-france-pays-de-la-loire",
+   "pbf_url": "https://download.geofabrik.de/europe/france/pays-de-la-loire/pays-de-la-loire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/picardie/picardie",
+   "slug": "europe-france-picardie",
+   "pbf_url": "https://download.geofabrik.de/europe/france/picardie/picardie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/poitou-charentes/poitou-charentes",
+   "slug": "europe-france-poitou-charentes",
+   "pbf_url": "https://download.geofabrik.de/europe/france/poitou-charentes/poitou-charentes-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/provence-alpes-cote-d-azur/provence-alpes-cote-d-azur",
+   "slug": "europe-france-provence-alpes-cote-d-azur",
+   "pbf_url": "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur/provence-alpes-cote-d-azur-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/reunion/reunion",
+   "slug": "europe-france-reunion",
+   "pbf_url": "https://download.geofabrik.de/europe/france/reunion/reunion-latest.osm.pbf"
+  },
+  {
+   "id": "europe/france/rhone-alpes/rhone-alpes",
+   "slug": "europe-france-rhone-alpes",
+   "pbf_url": "https://download.geofabrik.de/europe/france/rhone-alpes/rhone-alpes-latest.osm.pbf"
+  },
+  {
+   "id": "europe/georgia/georgia",
+   "slug": "europe-georgia",
+   "pbf_url": "https://download.geofabrik.de/europe/georgia/georgia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/baden-wuerttemberg/freiburg-regbez/freiburg-regbez",
+   "slug": "europe-germany-baden-wuerttemberg-freiburg-regbez",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/freiburg-regbez/freiburg-regbez-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/baden-wuerttemberg/karlsruhe-regbez/karlsruhe-regbez",
+   "slug": "europe-germany-baden-wuerttemberg-karlsruhe-regbez",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/karlsruhe-regbez/karlsruhe-regbez-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/baden-wuerttemberg/stuttgart-regbez/stuttgart-regbez",
+   "slug": "europe-germany-baden-wuerttemberg-stuttgart-regbez",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/stuttgart-regbez/stuttgart-regbez-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/baden-wuerttemberg/tuebingen-regbez/tuebingen-regbez",
+   "slug": "europe-germany-baden-wuerttemberg-tuebingen-regbez",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/tuebingen-regbez/tuebingen-regbez-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/bayern/mittelfranken/mittelfranken",
+   "slug": "europe-germany-bayern-mittelfranken",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/bayern/mittelfranken/mittelfranken-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/bayern/niederbayern/niederbayern",
+   "slug": "europe-germany-bayern-niederbayern",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/bayern/niederbayern/niederbayern-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/bayern/oberbayern/oberbayern",
+   "slug": "europe-germany-bayern-oberbayern",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/bayern/oberbayern/oberbayern-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/bayern/oberfranken/oberfranken",
+   "slug": "europe-germany-bayern-oberfranken",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/bayern/oberfranken/oberfranken-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/bayern/oberpfalz/oberpfalz",
+   "slug": "europe-germany-bayern-oberpfalz",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/bayern/oberpfalz/oberpfalz-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/bayern/schwaben/schwaben",
+   "slug": "europe-germany-bayern-schwaben",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/bayern/schwaben/schwaben-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/bayern/unterfranken/unterfranken",
+   "slug": "europe-germany-bayern-unterfranken",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/bayern/unterfranken/unterfranken-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/berlin/berlin",
+   "slug": "europe-germany-berlin",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/berlin/berlin-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/brandenburg/brandenburg",
+   "slug": "europe-germany-brandenburg",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/brandenburg/brandenburg-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/bremen/bremen",
+   "slug": "europe-germany-bremen",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/bremen/bremen-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/hamburg/hamburg",
+   "slug": "europe-germany-hamburg",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/hamburg/hamburg-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/hessen/hessen",
+   "slug": "europe-germany-hessen",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/hessen/hessen-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/mecklenburg-vorpommern/mecklenburg-vorpommern",
+   "slug": "europe-germany-mecklenburg-vorpommern",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/mecklenburg-vorpommern/mecklenburg-vorpommern-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/niedersachsen/niedersachsen",
+   "slug": "europe-germany-niedersachsen",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/niedersachsen/niedersachsen-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/nordrhein-westfalen/arnsberg-regbez/arnsberg-regbez",
+   "slug": "europe-germany-nordrhein-westfalen-arnsberg-regbez",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/arnsberg-regbez/arnsberg-regbez-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/nordrhein-westfalen/detmold-regbez/detmold-regbez",
+   "slug": "europe-germany-nordrhein-westfalen-detmold-regbez",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/detmold-regbez/detmold-regbez-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/nordrhein-westfalen/duesseldorf-regbez/duesseldorf-regbez",
+   "slug": "europe-germany-nordrhein-westfalen-duesseldorf-regbez",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/duesseldorf-regbez/duesseldorf-regbez-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/nordrhein-westfalen/koeln-regbez/koeln-regbez",
+   "slug": "europe-germany-nordrhein-westfalen-koeln-regbez",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/koeln-regbez/koeln-regbez-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/nordrhein-westfalen/muenster-regbez/muenster-regbez",
+   "slug": "europe-germany-nordrhein-westfalen-muenster-regbez",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/muenster-regbez/muenster-regbez-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/rheinland-pfalz/rheinland-pfalz",
+   "slug": "europe-germany-rheinland-pfalz",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/rheinland-pfalz/rheinland-pfalz-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/saarland/saarland",
+   "slug": "europe-germany-saarland",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/saarland/saarland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/sachsen-anhalt/sachsen-anhalt",
+   "slug": "europe-germany-sachsen-anhalt",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/sachsen-anhalt/sachsen-anhalt-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/sachsen/sachsen",
+   "slug": "europe-germany-sachsen",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/sachsen/sachsen-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/schleswig-holstein/schleswig-holstein",
+   "slug": "europe-germany-schleswig-holstein",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/schleswig-holstein/schleswig-holstein-latest.osm.pbf"
+  },
+  {
+   "id": "europe/germany/thueringen/thueringen",
+   "slug": "europe-germany-thueringen",
+   "pbf_url": "https://download.geofabrik.de/europe/germany/thueringen/thueringen-latest.osm.pbf"
+  },
+  {
+   "id": "europe/great-britain/great-britain",
+   "slug": "europe-great-britain",
+   "pbf_url": "https://download.geofabrik.de/europe/great-britain/great-britain-latest.osm.pbf"
+  },
+  {
+   "id": "europe/greece/greece",
+   "slug": "europe-greece",
+   "pbf_url": "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf"
+  },
+  {
+   "id": "europe/guernsey-jersey/guernsey-jersey",
+   "slug": "europe-guernsey-jersey",
+   "pbf_url": "https://download.geofabrik.de/europe/guernsey-jersey/guernsey-jersey-latest.osm.pbf"
+  },
+  {
+   "id": "europe/hungary/hungary",
+   "slug": "europe-hungary",
+   "pbf_url": "https://download.geofabrik.de/europe/hungary/hungary-latest.osm.pbf"
+  },
+  {
+   "id": "europe/iceland/iceland",
+   "slug": "europe-iceland",
+   "pbf_url": "https://download.geofabrik.de/europe/iceland/iceland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "slug": "europe-ireland-and-northern-ireland",
+   "pbf_url": "https://download.geofabrik.de/europe/ireland-and-northern-ireland/ireland-and-northern-ireland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/isle-of-man/isle-of-man",
+   "slug": "europe-isle-of-man",
+   "pbf_url": "https://download.geofabrik.de/europe/isle-of-man/isle-of-man-latest.osm.pbf"
+  },
+  {
+   "id": "europe/italy/centro/centro",
+   "slug": "europe-italy-centro",
+   "pbf_url": "https://download.geofabrik.de/europe/italy/centro/centro-latest.osm.pbf"
+  },
+  {
+   "id": "europe/italy/isole/isole",
+   "slug": "europe-italy-isole",
+   "pbf_url": "https://download.geofabrik.de/europe/italy/isole/isole-latest.osm.pbf"
+  },
+  {
+   "id": "europe/italy/nord-est/nord-est",
+   "slug": "europe-italy-nord-est",
+   "pbf_url": "https://download.geofabrik.de/europe/italy/nord-est/nord-est-latest.osm.pbf"
+  },
+  {
+   "id": "europe/italy/nord-ovest/nord-ovest",
+   "slug": "europe-italy-nord-ovest",
+   "pbf_url": "https://download.geofabrik.de/europe/italy/nord-ovest/nord-ovest-latest.osm.pbf"
+  },
+  {
+   "id": "europe/italy/sud/sud",
+   "slug": "europe-italy-sud",
+   "pbf_url": "https://download.geofabrik.de/europe/italy/sud/sud-latest.osm.pbf"
+  },
+  {
+   "id": "europe/kosovo/kosovo",
+   "slug": "europe-kosovo",
+   "pbf_url": "https://download.geofabrik.de/europe/kosovo/kosovo-latest.osm.pbf"
+  },
+  {
+   "id": "europe/latvia/latvia",
+   "slug": "europe-latvia",
+   "pbf_url": "https://download.geofabrik.de/europe/latvia/latvia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/liechtenstein/liechtenstein",
+   "slug": "europe-liechtenstein",
+   "pbf_url": "https://download.geofabrik.de/europe/liechtenstein/liechtenstein-latest.osm.pbf"
+  },
+  {
+   "id": "europe/lithuania/lithuania",
+   "slug": "europe-lithuania",
+   "pbf_url": "https://download.geofabrik.de/europe/lithuania/lithuania-latest.osm.pbf"
+  },
+  {
+   "id": "europe/luxembourg/luxembourg",
+   "slug": "europe-luxembourg",
+   "pbf_url": "https://download.geofabrik.de/europe/luxembourg/luxembourg-latest.osm.pbf"
+  },
+  {
+   "id": "europe/macedonia/macedonia",
+   "slug": "europe-macedonia",
+   "pbf_url": "https://download.geofabrik.de/europe/macedonia/macedonia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/malta/malta",
+   "slug": "europe-malta",
+   "pbf_url": "https://download.geofabrik.de/europe/malta/malta-latest.osm.pbf"
+  },
+  {
+   "id": "europe/moldova/moldova",
+   "slug": "europe-moldova",
+   "pbf_url": "https://download.geofabrik.de/europe/moldova/moldova-latest.osm.pbf"
+  },
+  {
+   "id": "europe/monaco/monaco",
+   "slug": "europe-monaco",
+   "pbf_url": "https://download.geofabrik.de/europe/monaco/monaco-latest.osm.pbf"
+  },
+  {
+   "id": "europe/montenegro/montenegro",
+   "slug": "europe-montenegro",
+   "pbf_url": "https://download.geofabrik.de/europe/montenegro/montenegro-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/drenthe/drenthe",
+   "slug": "europe-netherlands-drenthe",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/drenthe/drenthe-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/flevoland/flevoland",
+   "slug": "europe-netherlands-flevoland",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/flevoland/flevoland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/friesland/friesland",
+   "slug": "europe-netherlands-friesland",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/friesland/friesland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/gelderland/gelderland",
+   "slug": "europe-netherlands-gelderland",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/gelderland/gelderland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/groningen/groningen",
+   "slug": "europe-netherlands-groningen",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/groningen/groningen-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/limburg/limburg",
+   "slug": "europe-netherlands-limburg",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/limburg/limburg-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/noord-brabant/noord-brabant",
+   "slug": "europe-netherlands-noord-brabant",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/noord-brabant/noord-brabant-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/noord-holland/noord-holland",
+   "slug": "europe-netherlands-noord-holland",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/noord-holland/noord-holland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/overijssel/overijssel",
+   "slug": "europe-netherlands-overijssel",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/overijssel/overijssel-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/utrecht/utrecht",
+   "slug": "europe-netherlands-utrecht",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/utrecht/utrecht-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/zeeland/zeeland",
+   "slug": "europe-netherlands-zeeland",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/zeeland/zeeland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/netherlands/zuid-holland/zuid-holland",
+   "slug": "europe-netherlands-zuid-holland",
+   "pbf_url": "https://download.geofabrik.de/europe/netherlands/zuid-holland/zuid-holland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/norway/nord-norge/nord-norge",
+   "slug": "europe-norway-nord-norge",
+   "pbf_url": "https://download.geofabrik.de/europe/norway/nord-norge/nord-norge-latest.osm.pbf"
+  },
+  {
+   "id": "europe/norway/ostlandet/ostlandet",
+   "slug": "europe-norway-ostlandet",
+   "pbf_url": "https://download.geofabrik.de/europe/norway/ostlandet/ostlandet-latest.osm.pbf"
+  },
+  {
+   "id": "europe/norway/sorlandet/sorlandet",
+   "slug": "europe-norway-sorlandet",
+   "pbf_url": "https://download.geofabrik.de/europe/norway/sorlandet/sorlandet-latest.osm.pbf"
+  },
+  {
+   "id": "europe/norway/svalbard-janmayen/svalbard-janmayen",
+   "slug": "europe-norway-svalbard-janmayen",
+   "pbf_url": "https://download.geofabrik.de/europe/norway/svalbard-janmayen/svalbard-janmayen-latest.osm.pbf"
+  },
+  {
+   "id": "europe/norway/trondelag/trondelag",
+   "slug": "europe-norway-trondelag",
+   "pbf_url": "https://download.geofabrik.de/europe/norway/trondelag/trondelag-latest.osm.pbf"
+  },
+  {
+   "id": "europe/norway/vestlandet/vestlandet",
+   "slug": "europe-norway-vestlandet",
+   "pbf_url": "https://download.geofabrik.de/europe/norway/vestlandet/vestlandet-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/dolnoslaskie/dolnoslaskie",
+   "slug": "europe-poland-dolnoslaskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/dolnoslaskie/dolnoslaskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/kujawsko-pomorskie/kujawsko-pomorskie",
+   "slug": "europe-poland-kujawsko-pomorskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/kujawsko-pomorskie/kujawsko-pomorskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/lodzkie/lodzkie",
+   "slug": "europe-poland-lodzkie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/lodzkie/lodzkie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/lubelskie/lubelskie",
+   "slug": "europe-poland-lubelskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/lubelskie/lubelskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/lubuskie/lubuskie",
+   "slug": "europe-poland-lubuskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/lubuskie/lubuskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/malopolskie/malopolskie",
+   "slug": "europe-poland-malopolskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/malopolskie/malopolskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/mazowieckie/mazowieckie",
+   "slug": "europe-poland-mazowieckie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/mazowieckie/mazowieckie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/opolskie/opolskie",
+   "slug": "europe-poland-opolskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/opolskie/opolskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/podkarpackie/podkarpackie",
+   "slug": "europe-poland-podkarpackie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/podkarpackie/podkarpackie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/podlaskie/podlaskie",
+   "slug": "europe-poland-podlaskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/podlaskie/podlaskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/pomorskie/pomorskie",
+   "slug": "europe-poland-pomorskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/pomorskie/pomorskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/slaskie/slaskie",
+   "slug": "europe-poland-slaskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/slaskie/slaskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/swietokrzyskie/swietokrzyskie",
+   "slug": "europe-poland-swietokrzyskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/swietokrzyskie/swietokrzyskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/warminsko-mazurskie/warminsko-mazurskie",
+   "slug": "europe-poland-warminsko-mazurskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/warminsko-mazurskie/warminsko-mazurskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/wielkopolskie/wielkopolskie",
+   "slug": "europe-poland-wielkopolskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/wielkopolskie/wielkopolskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/poland/zachodniopomorskie/zachodniopomorskie",
+   "slug": "europe-poland-zachodniopomorskie",
+   "pbf_url": "https://download.geofabrik.de/europe/poland/zachodniopomorskie/zachodniopomorskie-latest.osm.pbf"
+  },
+  {
+   "id": "europe/portugal/portugal",
+   "slug": "europe-portugal",
+   "pbf_url": "https://download.geofabrik.de/europe/portugal/portugal-latest.osm.pbf"
+  },
+  {
+   "id": "europe/romania/romania",
+   "slug": "europe-romania",
+   "pbf_url": "https://download.geofabrik.de/europe/romania/romania-latest.osm.pbf"
+  },
+  {
+   "id": "europe/serbia/serbia",
+   "slug": "europe-serbia",
+   "pbf_url": "https://download.geofabrik.de/europe/serbia/serbia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/slovakia/slovakia",
+   "slug": "europe-slovakia",
+   "pbf_url": "https://download.geofabrik.de/europe/slovakia/slovakia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/slovenia/slovenia",
+   "slug": "europe-slovenia",
+   "pbf_url": "https://download.geofabrik.de/europe/slovenia/slovenia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/andalucia/andalucia",
+   "slug": "europe-spain-andalucia",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/andalucia/andalucia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/aragon/aragon",
+   "slug": "europe-spain-aragon",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/aragon/aragon-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/asturias/asturias",
+   "slug": "europe-spain-asturias",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/asturias/asturias-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/cantabria/cantabria",
+   "slug": "europe-spain-cantabria",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/cantabria/cantabria-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/castilla-la-mancha/castilla-la-mancha",
+   "slug": "europe-spain-castilla-la-mancha",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/castilla-la-mancha/castilla-la-mancha-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/castilla-y-leon/castilla-y-leon",
+   "slug": "europe-spain-castilla-y-leon",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/castilla-y-leon/castilla-y-leon-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/cataluna/cataluna",
+   "slug": "europe-spain-cataluna",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/cataluna/cataluna-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/ceuta/ceuta",
+   "slug": "europe-spain-ceuta",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/ceuta/ceuta-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/extremadura/extremadura",
+   "slug": "europe-spain-extremadura",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/extremadura/extremadura-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/galicia/galicia",
+   "slug": "europe-spain-galicia",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/galicia/galicia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/islas-baleares/islas-baleares",
+   "slug": "europe-spain-islas-baleares",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/islas-baleares/islas-baleares-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/la-rioja/la-rioja",
+   "slug": "europe-spain-la-rioja",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/la-rioja/la-rioja-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/madrid/madrid",
+   "slug": "europe-spain-madrid",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/madrid/madrid-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/melilla/melilla",
+   "slug": "europe-spain-melilla",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/melilla/melilla-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/murcia/murcia",
+   "slug": "europe-spain-murcia",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/murcia/murcia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/navarra/navarra",
+   "slug": "europe-spain-navarra",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/navarra/navarra-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/pais-vasco/pais-vasco",
+   "slug": "europe-spain-pais-vasco",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/pais-vasco/pais-vasco-latest.osm.pbf"
+  },
+  {
+   "id": "europe/spain/valencia/valencia",
+   "slug": "europe-spain-valencia",
+   "pbf_url": "https://download.geofabrik.de/europe/spain/valencia/valencia-latest.osm.pbf"
+  },
+  {
+   "id": "europe/sweden/sweden",
+   "slug": "europe-sweden",
+   "pbf_url": "https://download.geofabrik.de/europe/sweden/sweden-latest.osm.pbf"
+  },
+  {
+   "id": "europe/switzerland/switzerland",
+   "slug": "europe-switzerland",
+   "pbf_url": "https://download.geofabrik.de/europe/switzerland/switzerland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/turkey/turkey",
+   "slug": "europe-turkey",
+   "pbf_url": "https://download.geofabrik.de/europe/turkey/turkey-latest.osm.pbf"
+  },
+  {
+   "id": "europe/ukraine/ukraine",
+   "slug": "europe-ukraine",
+   "pbf_url": "https://download.geofabrik.de/europe/ukraine/ukraine-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/bermuda/bermuda",
+   "slug": "europe-united-kingdom-bermuda",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/bermuda/bermuda-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/bedfordshire/bedfordshire",
+   "slug": "europe-united-kingdom-england-bedfordshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/bedfordshire/bedfordshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/berkshire/berkshire",
+   "slug": "europe-united-kingdom-england-berkshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/berkshire/berkshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/bristol/bristol",
+   "slug": "europe-united-kingdom-england-bristol",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/bristol/bristol-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/buckinghamshire/buckinghamshire",
+   "slug": "europe-united-kingdom-england-buckinghamshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/buckinghamshire/buckinghamshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/cambridgeshire/cambridgeshire",
+   "slug": "europe-united-kingdom-england-cambridgeshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/cambridgeshire/cambridgeshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/cheshire/cheshire",
+   "slug": "europe-united-kingdom-england-cheshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/cheshire/cheshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/cornwall/cornwall",
+   "slug": "europe-united-kingdom-england-cornwall",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/cornwall/cornwall-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/cumbria/cumbria",
+   "slug": "europe-united-kingdom-england-cumbria",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/cumbria/cumbria-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/derbyshire/derbyshire",
+   "slug": "europe-united-kingdom-england-derbyshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/derbyshire/derbyshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/devon/devon",
+   "slug": "europe-united-kingdom-england-devon",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/devon/devon-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/dorset/dorset",
+   "slug": "europe-united-kingdom-england-dorset",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/dorset/dorset-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/durham/durham",
+   "slug": "europe-united-kingdom-england-durham",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/durham/durham-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/east-sussex/east-sussex",
+   "slug": "europe-united-kingdom-england-east-sussex",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/east-sussex/east-sussex-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/east-yorkshire-with-hull/east-yorkshire-with-hull",
+   "slug": "europe-united-kingdom-england-east-yorkshire-with-hull",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/east-yorkshire-with-hull/east-yorkshire-with-hull-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/essex/essex",
+   "slug": "europe-united-kingdom-england-essex",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/essex/essex-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/gloucestershire/gloucestershire",
+   "slug": "europe-united-kingdom-england-gloucestershire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/gloucestershire/gloucestershire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/greater-london/greater-london",
+   "slug": "europe-united-kingdom-england-greater-london",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/greater-london/greater-london-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/greater-manchester/greater-manchester",
+   "slug": "europe-united-kingdom-england-greater-manchester",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/greater-manchester/greater-manchester-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/hampshire/hampshire",
+   "slug": "europe-united-kingdom-england-hampshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/hampshire/hampshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/herefordshire/herefordshire",
+   "slug": "europe-united-kingdom-england-herefordshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/herefordshire/herefordshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/hertfordshire/hertfordshire",
+   "slug": "europe-united-kingdom-england-hertfordshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/hertfordshire/hertfordshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/isle-of-wight/isle-of-wight",
+   "slug": "europe-united-kingdom-england-isle-of-wight",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/isle-of-wight/isle-of-wight-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/kent/kent",
+   "slug": "europe-united-kingdom-england-kent",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/kent/kent-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/lancashire/lancashire",
+   "slug": "europe-united-kingdom-england-lancashire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/lancashire/lancashire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/leicestershire/leicestershire",
+   "slug": "europe-united-kingdom-england-leicestershire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/leicestershire/leicestershire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/lincolnshire/lincolnshire",
+   "slug": "europe-united-kingdom-england-lincolnshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/lincolnshire/lincolnshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/merseyside/merseyside",
+   "slug": "europe-united-kingdom-england-merseyside",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/merseyside/merseyside-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/norfolk/norfolk",
+   "slug": "europe-united-kingdom-england-norfolk",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/norfolk/norfolk-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/north-yorkshire/north-yorkshire",
+   "slug": "europe-united-kingdom-england-north-yorkshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/north-yorkshire/north-yorkshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/northamptonshire/northamptonshire",
+   "slug": "europe-united-kingdom-england-northamptonshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/northamptonshire/northamptonshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/northumberland/northumberland",
+   "slug": "europe-united-kingdom-england-northumberland",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/northumberland/northumberland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/nottinghamshire/nottinghamshire",
+   "slug": "europe-united-kingdom-england-nottinghamshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/nottinghamshire/nottinghamshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/oxfordshire/oxfordshire",
+   "slug": "europe-united-kingdom-england-oxfordshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/oxfordshire/oxfordshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/rutland/rutland",
+   "slug": "europe-united-kingdom-england-rutland",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/rutland/rutland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/shropshire/shropshire",
+   "slug": "europe-united-kingdom-england-shropshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/shropshire/shropshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/somerset/somerset",
+   "slug": "europe-united-kingdom-england-somerset",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/somerset/somerset-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/south-yorkshire/south-yorkshire",
+   "slug": "europe-united-kingdom-england-south-yorkshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/south-yorkshire/south-yorkshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/staffordshire/staffordshire",
+   "slug": "europe-united-kingdom-england-staffordshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/staffordshire/staffordshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/suffolk/suffolk",
+   "slug": "europe-united-kingdom-england-suffolk",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/suffolk/suffolk-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/surrey/surrey",
+   "slug": "europe-united-kingdom-england-surrey",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/surrey/surrey-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/tyne-and-wear/tyne-and-wear",
+   "slug": "europe-united-kingdom-england-tyne-and-wear",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/tyne-and-wear/tyne-and-wear-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/warwickshire/warwickshire",
+   "slug": "europe-united-kingdom-england-warwickshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/warwickshire/warwickshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/west-midlands/west-midlands",
+   "slug": "europe-united-kingdom-england-west-midlands",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/west-midlands/west-midlands-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/west-sussex/west-sussex",
+   "slug": "europe-united-kingdom-england-west-sussex",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/west-sussex/west-sussex-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/west-yorkshire/west-yorkshire",
+   "slug": "europe-united-kingdom-england-west-yorkshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/west-yorkshire/west-yorkshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/wiltshire/wiltshire",
+   "slug": "europe-united-kingdom-england-wiltshire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/wiltshire/wiltshire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/england/worcestershire/worcestershire",
+   "slug": "europe-united-kingdom-england-worcestershire",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/england/worcestershire/worcestershire-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/falklands/falklands",
+   "slug": "europe-united-kingdom-falklands",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/falklands/falklands-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/scotland/scotland",
+   "slug": "europe-united-kingdom-scotland",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/scotland/scotland-latest.osm.pbf"
+  },
+  {
+   "id": "europe/united-kingdom/wales/wales",
+   "slug": "europe-united-kingdom-wales",
+   "pbf_url": "https://download.geofabrik.de/europe/united-kingdom/wales/wales-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/alberta/alberta",
+   "slug": "north-america-canada-alberta",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/alberta/alberta-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/british-columbia/interior-admreg/interior-admreg",
+   "slug": "north-america-canada-british-columbia-interior-admreg",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/british-columbia/interior-admreg/interior-admreg-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/british-columbia/island-admreg/island-admreg",
+   "slug": "north-america-canada-british-columbia-island-admreg",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/british-columbia/island-admreg/island-admreg-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/british-columbia/kootenay-admreg/kootenay-admreg",
+   "slug": "north-america-canada-british-columbia-kootenay-admreg",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/british-columbia/kootenay-admreg/kootenay-admreg-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/british-columbia/north-admreg/north-admreg",
+   "slug": "north-america-canada-british-columbia-north-admreg",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/british-columbia/north-admreg/north-admreg-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/british-columbia/okanagan-admreg/okanagan-admreg",
+   "slug": "north-america-canada-british-columbia-okanagan-admreg",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/british-columbia/okanagan-admreg/okanagan-admreg-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/british-columbia/southcoast-admreg/southcoast-admreg",
+   "slug": "north-america-canada-british-columbia-southcoast-admreg",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/british-columbia/southcoast-admreg/southcoast-admreg-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/manitoba/manitoba",
+   "slug": "north-america-canada-manitoba",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/manitoba/manitoba-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/new-brunswick/new-brunswick",
+   "slug": "north-america-canada-new-brunswick",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/new-brunswick/new-brunswick-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/newfoundland-and-labrador/newfoundland-and-labrador",
+   "slug": "north-america-canada-newfoundland-and-labrador",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/newfoundland-and-labrador/newfoundland-and-labrador-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/northwest-territories/northwest-territories",
+   "slug": "north-america-canada-northwest-territories",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/northwest-territories/northwest-territories-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/nova-scotia/nova-scotia",
+   "slug": "north-america-canada-nova-scotia",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/nova-scotia/nova-scotia-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/nunavut/kitikmeot/kitikmeot",
+   "slug": "north-america-canada-nunavut-kitikmeot",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/nunavut/kitikmeot/kitikmeot-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/nunavut/kivalliq/kivalliq",
+   "slug": "north-america-canada-nunavut-kivalliq",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/nunavut/kivalliq/kivalliq-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/nunavut/qikiqtaaluk/qikiqtaaluk",
+   "slug": "north-america-canada-nunavut-qikiqtaaluk",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/nunavut/qikiqtaaluk/qikiqtaaluk-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/ontario/ontario",
+   "slug": "north-america-canada-ontario",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/ontario/ontario-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/prince-edward-island/prince-edward-island",
+   "slug": "north-america-canada-prince-edward-island",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/prince-edward-island/prince-edward-island-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/quebec/quebec",
+   "slug": "north-america-canada-quebec",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/quebec/quebec-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/saskatchewan/saskatchewan",
+   "slug": "north-america-canada-saskatchewan",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/saskatchewan/saskatchewan-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/canada/yukon/yukon",
+   "slug": "north-america-canada-yukon",
+   "pbf_url": "https://download.geofabrik.de/north-america/canada/yukon/yukon-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/greenland/greenland",
+   "slug": "north-america-greenland",
+   "pbf_url": "https://download.geofabrik.de/north-america/greenland/greenland-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/mexico/mexico",
+   "slug": "north-america-mexico",
+   "pbf_url": "https://download.geofabrik.de/north-america/mexico/mexico-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/alabama/alabama",
+   "slug": "north-america-us-alabama",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/alabama/alabama-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/alaska/alaska",
+   "slug": "north-america-us-alaska",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/alaska/alaska-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/arizona/arizona",
+   "slug": "north-america-us-arizona",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/arizona/arizona-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/arkansas/arkansas",
+   "slug": "north-america-us-arkansas",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/arkansas/arkansas-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/california/norcal/norcal",
+   "slug": "north-america-us-california-norcal",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/california/norcal/norcal-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/california/socal/socal",
+   "slug": "north-america-us-california-socal",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/california/socal/socal-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/colorado/colorado",
+   "slug": "north-america-us-colorado",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/colorado/colorado-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/connecticut/connecticut",
+   "slug": "north-america-us-connecticut",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/connecticut/connecticut-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/delaware/delaware",
+   "slug": "north-america-us-delaware",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/delaware/delaware-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/district-of-columbia/district-of-columbia",
+   "slug": "north-america-us-district-of-columbia",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/district-of-columbia/district-of-columbia-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/florida/florida",
+   "slug": "north-america-us-florida",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/florida/florida-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/georgia/georgia",
+   "slug": "north-america-us-georgia",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/georgia/georgia-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/hawaii/hawaii",
+   "slug": "north-america-us-hawaii",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/hawaii/hawaii-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/idaho/idaho",
+   "slug": "north-america-us-idaho",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/idaho/idaho-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/illinois/illinois",
+   "slug": "north-america-us-illinois",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/illinois/illinois-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/indiana/indiana",
+   "slug": "north-america-us-indiana",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/indiana/indiana-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/iowa/iowa",
+   "slug": "north-america-us-iowa",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/iowa/iowa-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/kansas/kansas",
+   "slug": "north-america-us-kansas",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/kansas/kansas-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/kentucky/kentucky",
+   "slug": "north-america-us-kentucky",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/kentucky/kentucky-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/louisiana/louisiana",
+   "slug": "north-america-us-louisiana",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/louisiana/louisiana-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/maine/maine",
+   "slug": "north-america-us-maine",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/maine/maine-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/maryland/maryland",
+   "slug": "north-america-us-maryland",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/maryland/maryland-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/massachusetts/massachusetts",
+   "slug": "north-america-us-massachusetts",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/massachusetts/massachusetts-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/michigan/michigan",
+   "slug": "north-america-us-michigan",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/michigan/michigan-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/minnesota/minnesota",
+   "slug": "north-america-us-minnesota",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/minnesota/minnesota-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/mississippi/mississippi",
+   "slug": "north-america-us-mississippi",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/mississippi/mississippi-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/missouri/missouri",
+   "slug": "north-america-us-missouri",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/missouri/missouri-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/montana/montana",
+   "slug": "north-america-us-montana",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/montana/montana-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/nebraska/nebraska",
+   "slug": "north-america-us-nebraska",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/nebraska/nebraska-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/nevada/nevada",
+   "slug": "north-america-us-nevada",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/nevada/nevada-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/new-hampshire/new-hampshire",
+   "slug": "north-america-us-new-hampshire",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/new-hampshire/new-hampshire-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/new-jersey/new-jersey",
+   "slug": "north-america-us-new-jersey",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/new-jersey/new-jersey-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/new-mexico/new-mexico",
+   "slug": "north-america-us-new-mexico",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/new-mexico/new-mexico-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/new-york/new-york",
+   "slug": "north-america-us-new-york",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/new-york/new-york-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/north-carolina/north-carolina",
+   "slug": "north-america-us-north-carolina",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/north-carolina/north-carolina-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/north-dakota/north-dakota",
+   "slug": "north-america-us-north-dakota",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/north-dakota/north-dakota-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/ohio/ohio",
+   "slug": "north-america-us-ohio",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/ohio/ohio-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/oklahoma/oklahoma",
+   "slug": "north-america-us-oklahoma",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/oklahoma/oklahoma-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/oregon/oregon",
+   "slug": "north-america-us-oregon",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/oregon/oregon-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/pennsylvania/pennsylvania",
+   "slug": "north-america-us-pennsylvania",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/pennsylvania/pennsylvania-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/puerto-rico/puerto-rico",
+   "slug": "north-america-us-puerto-rico",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/puerto-rico/puerto-rico-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/rhode-island/rhode-island",
+   "slug": "north-america-us-rhode-island",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/rhode-island/rhode-island-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/south-carolina/south-carolina",
+   "slug": "north-america-us-south-carolina",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/south-carolina/south-carolina-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/south-dakota/south-dakota",
+   "slug": "north-america-us-south-dakota",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/south-dakota/south-dakota-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/tennessee/tennessee",
+   "slug": "north-america-us-tennessee",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/tennessee/tennessee-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/texas/texas",
+   "slug": "north-america-us-texas",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/texas/texas-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/us-virgin-islands/us-virgin-islands",
+   "slug": "north-america-us-us-virgin-islands",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/us-virgin-islands/us-virgin-islands-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/utah/utah",
+   "slug": "north-america-us-utah",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/utah/utah-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/vermont/vermont",
+   "slug": "north-america-us-vermont",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/vermont/vermont-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/virginia/virginia",
+   "slug": "north-america-us-virginia",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/virginia/virginia-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/washington/washington",
+   "slug": "north-america-us-washington",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/washington/washington-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/west-virginia/west-virginia",
+   "slug": "north-america-us-west-virginia",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/west-virginia/west-virginia-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/wisconsin/wisconsin",
+   "slug": "north-america-us-wisconsin",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/wisconsin/wisconsin-latest.osm.pbf"
+  },
+  {
+   "id": "north-america/us/wyoming/wyoming",
+   "slug": "north-america-us-wyoming",
+   "pbf_url": "https://download.geofabrik.de/north-america/us/wyoming/wyoming-latest.osm.pbf"
+  },
+  {
+   "id": "russia/central-fed-district/central-fed-district",
+   "slug": "russia-central-fed-district",
+   "pbf_url": "https://download.geofabrik.de/russia/central-fed-district/central-fed-district-latest.osm.pbf"
+  },
+  {
+   "id": "russia/crimean-fed-district/crimean-fed-district",
+   "slug": "russia-crimean-fed-district",
+   "pbf_url": "https://download.geofabrik.de/russia/crimean-fed-district/crimean-fed-district-latest.osm.pbf"
+  },
+  {
+   "id": "russia/far-eastern-fed-district/far-eastern-fed-district",
+   "slug": "russia-far-eastern-fed-district",
+   "pbf_url": "https://download.geofabrik.de/russia/far-eastern-fed-district/far-eastern-fed-district-latest.osm.pbf"
+  },
+  {
+   "id": "russia/kaliningrad/kaliningrad",
+   "slug": "russia-kaliningrad",
+   "pbf_url": "https://download.geofabrik.de/russia/kaliningrad/kaliningrad-latest.osm.pbf"
+  },
+  {
+   "id": "russia/north-caucasus-fed-district/north-caucasus-fed-district",
+   "slug": "russia-north-caucasus-fed-district",
+   "pbf_url": "https://download.geofabrik.de/russia/north-caucasus-fed-district/north-caucasus-fed-district-latest.osm.pbf"
+  },
+  {
+   "id": "russia/siberian-fed-district/siberian-fed-district",
+   "slug": "russia-siberian-fed-district",
+   "pbf_url": "https://download.geofabrik.de/russia/siberian-fed-district/siberian-fed-district-latest.osm.pbf"
+  },
+  {
+   "id": "russia/south-fed-district/south-fed-district",
+   "slug": "russia-south-fed-district",
+   "pbf_url": "https://download.geofabrik.de/russia/south-fed-district/south-fed-district-latest.osm.pbf"
+  },
+  {
+   "id": "russia/ural-fed-district/ural-fed-district",
+   "slug": "russia-ural-fed-district",
+   "pbf_url": "https://download.geofabrik.de/russia/ural-fed-district/ural-fed-district-latest.osm.pbf"
+  },
+  {
+   "id": "russia/volga-fed-district/volga-fed-district",
+   "slug": "russia-volga-fed-district",
+   "pbf_url": "https://download.geofabrik.de/russia/volga-fed-district/volga-fed-district-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/argentina/argentina",
+   "slug": "south-america-argentina",
+   "pbf_url": "https://download.geofabrik.de/south-america/argentina/argentina-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/bolivia/bolivia",
+   "slug": "south-america-bolivia",
+   "pbf_url": "https://download.geofabrik.de/south-america/bolivia/bolivia-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/brazil/centro-oeste/centro-oeste",
+   "slug": "south-america-brazil-centro-oeste",
+   "pbf_url": "https://download.geofabrik.de/south-america/brazil/centro-oeste/centro-oeste-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/brazil/nordeste/nordeste",
+   "slug": "south-america-brazil-nordeste",
+   "pbf_url": "https://download.geofabrik.de/south-america/brazil/nordeste/nordeste-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/brazil/norte/norte",
+   "slug": "south-america-brazil-norte",
+   "pbf_url": "https://download.geofabrik.de/south-america/brazil/norte/norte-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/brazil/sudeste/sudeste",
+   "slug": "south-america-brazil-sudeste",
+   "pbf_url": "https://download.geofabrik.de/south-america/brazil/sudeste/sudeste-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/brazil/sul/sul",
+   "slug": "south-america-brazil-sul",
+   "pbf_url": "https://download.geofabrik.de/south-america/brazil/sul/sul-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/chile/chile",
+   "slug": "south-america-chile",
+   "pbf_url": "https://download.geofabrik.de/south-america/chile/chile-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/colombia/colombia",
+   "slug": "south-america-colombia",
+   "pbf_url": "https://download.geofabrik.de/south-america/colombia/colombia-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/ecuador/ecuador",
+   "slug": "south-america-ecuador",
+   "pbf_url": "https://download.geofabrik.de/south-america/ecuador/ecuador-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/guyana/guyana",
+   "slug": "south-america-guyana",
+   "pbf_url": "https://download.geofabrik.de/south-america/guyana/guyana-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/paraguay/paraguay",
+   "slug": "south-america-paraguay",
+   "pbf_url": "https://download.geofabrik.de/south-america/paraguay/paraguay-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/peru/peru",
+   "slug": "south-america-peru",
+   "pbf_url": "https://download.geofabrik.de/south-america/peru/peru-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/suriname/suriname",
+   "slug": "south-america-suriname",
+   "pbf_url": "https://download.geofabrik.de/south-america/suriname/suriname-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/uruguay/uruguay",
+   "slug": "south-america-uruguay",
+   "pbf_url": "https://download.geofabrik.de/south-america/uruguay/uruguay-latest.osm.pbf"
+  },
+  {
+   "id": "south-america/venezuela/venezuela",
+   "slug": "south-america-venezuela",
+   "pbf_url": "https://download.geofabrik.de/south-america/venezuela/venezuela-latest.osm.pbf"
+  }
+ ]
+}

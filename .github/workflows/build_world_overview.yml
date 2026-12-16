@@ -1,0 +1,65 @@
+name: Build world overview
+
+# The whole world, zooms 0 to 8, in one file: openalbedo-world-overview.pmtiles on the Hugging
+# Face dataset. The map draws it below zoom 9 and wherever no region file has squares, so no
+# other map service is needed. Land and sea come from Planetiler (Natural Earth and the
+# simplified OpenStreetMap water polygons, both made for these zooms); places, roads, borders
+# and lakes come from the zooms 0-8 of our own region files (scripts/build_world_overview.py).
+# Runs weekly, after a week of daily region updates. Free: a GitHub runner, ~30 minutes.
+# Needs the repository secrets HF_TOKEN (or HF_TOKEN_ANKITA) and HF_DATASET_REPO.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 6 * * 0"   # Sundays
+
+env:
+  HF_TOKEN: ${{ secrets.HF_TOKEN_ANKITA || secrets.HF_TOKEN }}
+  HF_DATASET_REPO: ${{ secrets.HF_DATASET_REPO || 'openalbedo/openalbedo-world-map' }}
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  overview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "requests>=2.31,<3.0" "huggingface_hub>=0.23,<1.0" "pmtiles>=3.4,<4"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            data/sources
+            data/sovereign_tiles/planetiler.jar
+          key: overview-sources-v1
+      - name: Sources
+        run: |
+          mkdir -p data/sources data/sovereign_tiles/overview
+          get() { [ -s "$1" ] || curl -sSL --fail --retry 5 -o "$1" "$2"; }
+          get data/sovereign_tiles/planetiler.jar https://github.com/onthegomap/planetiler/releases/download/v0.8.4/planetiler.jar
+          get data/sources/simplified-water-polygons-split-3857.zip https://osmdata.openstreetmap.de/download/simplified-water-polygons-split-3857.zip
+          get data/sources/natural_earth_vector.sqlite.zip https://naciscdn.org/naturalearth/packages/natural_earth_vector.sqlite.zip
+          get data/sources/lake_centerline.shp.zip https://dev.maptiler.download/geodata/omt/lake_centerline.shp.zip
+          # A tiny OpenStreetMap file: Planetiler needs one; the world's own data comes from the regions.
+          curl -sSL --fail --retry 5 -o data/sovereign_tiles/overview/monaco-latest.osm.pbf https://download.geofabrik.de/europe/monaco-latest.osm.pbf
+      - name: Land and sea (Planetiler)
+        run: |
+          java -Xmx10g -jar data/sovereign_tiles/planetiler.jar --download=false \
+            --osm-path=data/sovereign_tiles/overview/monaco-latest.osm.pbf \
+            --water_polygons_path=data/sources/simplified-water-polygons-split-3857.zip \
+            --bounds=world --maxzoom=8 --output=data/sovereign_tiles/overview/world-base.pmtiles --force
+      - name: Join the regions
+        run: |
+          python scripts/build_world_overview.py --base data/sovereign_tiles/overview/world-base.pmtiles \
+            --manifest "https://huggingface.co/datasets/${HF_DATASET_REPO}/resolve/main/regions.json" \
+            --out data/sovereign_tiles/openalbedo-world-overview.pmtiles
+      - name: Publish
+        run: |
+          python scripts/cloud_publish_hf.py --file data/sovereign_tiles/openalbedo-world-overview.pmtiles \
+            --path-in-repo openalbedo-world-overview.pmtiles

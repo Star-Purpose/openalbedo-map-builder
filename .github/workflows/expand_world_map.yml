@@ -1,0 +1,327 @@
+name: Build OpenAlbedo Maps
+
+# One .pmtiles file per Geofabrik region on the Hugging Face dataset, rebuilt from fresh
+# OpenStreetMap data and written over the old file under the same name.
+#
+#   Every day      update: regions missing from the dataset, then the ones published longest
+#                  ago (older than 7 days). 40 a day renews the whole world in about two weeks.
+#   On demand      update, full (every region in one run), or one region.
+#   Monthly        GeoNames gazetteer, and Overture places for search (10-degree squares).
+#
+# Buildings: a second file per region, openalbedo-buildings-<slug>.pmtiles, from Overture Maps
+# (OpenStreetMap joined with Microsoft and Google Open Buildings). Every day the regions with a
+# base map but no buildings file go first, then files older than 30 days (Overture releases
+# monthly). 40 a day; set buildings_batch to 0 to skip. single-region builds every file.
+#
+# Roads: openalbedo-roads-<slug>.bin, the road network for directions worked out on the user's
+# own device. Missing first, then files of an older format (scripts/build_road_graph.py
+# FORMAT_VERSION), then files older than 14 days. 100 a day (a road file takes about 5 minutes,
+# 6 at a time), so every region is new within a week; set roads_batch to 0 to skip.
+#
+# Needs the repository secrets HF_TOKEN (or HF_TOKEN_ANKITA) and HF_DATASET_REPO.
+# Free: the repository is public, so GitHub Actions minutes cost nothing.
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_mode:
+        description: "update = missing then oldest; full = every region now; single-region = one region"
+        required: true
+        default: "update"
+        type: choice
+        options: [update, full, single-region]
+      batch_size:
+        description: "update: how many regions this run (1-250)"
+        required: false
+        default: "40"
+        type: string
+      region:
+        description: "single-region: Geofabrik path, for example asia/india/eastern-zone"
+        required: false
+        default: "asia/india/eastern-zone"
+        type: string
+      buildings_batch:
+        description: "Overture buildings: how many regions this run (0 = none; full = every region with a map)"
+        required: false
+        default: "40"
+        type: string
+      roads_batch:
+        description: "Road networks for directions: how many regions this run (0 = none)"
+        required: false
+        default: "100"
+        type: string
+      search_data:
+        description: "Also rebuild the search data (GeoNames and Overture places)"
+        required: false
+        default: false
+        type: boolean
+      remove_duplicates:
+        description: "Remove the 4 bundle files that repeat smaller regions (scripts/hf_remove_duplicates.py)"
+        required: false
+        default: false
+        type: boolean
+  schedule:
+    - cron: "23 4 * * *"   # map update, daily
+    - cron: "23 16 * * *"  # map update again, in case GitHub delays or skips the morning run
+    - cron: "17 5 1 * *"   # search data, monthly
+
+concurrency:
+  group: expand-world-map
+  cancel-in-progress: false
+
+env:
+  HF_TOKEN: ${{ secrets.HF_TOKEN_ANKITA || secrets.HF_TOKEN }}
+  HF_DATASET_REPO: ${{ secrets.HF_DATASET_REPO || 'openalbedo/openalbedo-world-map' }}
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  # ---------------------------------------------------------------- map regions
+  plan:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule != '17 5 1 * *' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      chunk0: ${{ steps.plan.outputs.chunk0 }}
+      chunk1: ${{ steps.plan.outputs.chunk1 }}
+      chunk2: ${{ steps.plan.outputs.chunk2 }}
+      buildings0: ${{ steps.plan.outputs.buildings0 }}
+      buildings1: ${{ steps.plan.outputs.buildings1 }}
+      buildings2: ${{ steps.plan.outputs.buildings2 }}
+      roads0: ${{ steps.plan.outputs.roads0 }}
+      roads1: ${{ steps.plan.outputs.roads1 }}
+      roads2: ${{ steps.plan.outputs.roads2 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "requests>=2.31,<3.0" "huggingface_hub>=0.23,<1.0"
+      - id: plan
+        env:
+          MODE: ${{ github.event.inputs.build_mode || 'update' }}
+          BATCH: ${{ github.event.inputs.batch_size || '40' }}
+          REGION: ${{ github.event.inputs.region || 'asia/india/eastern-zone' }}
+          BUILDINGS_BATCH: ${{ github.event.inputs.buildings_batch || '40' }}
+          ROADS_BATCH: ${{ github.event.inputs.roads_batch || '100' }}
+        run: |
+          # A run can hold at most 256 jobs per list, so the world is split into three lists.
+          if [ "$MODE" = "single-region" ]; then
+            echo "chunk0=$(python -c 'import json,os; print(json.dumps([os.environ["REGION"].strip("/")]))')" >> "$GITHUB_OUTPUT"
+            echo 'chunk1=[]' >> "$GITHUB_OUTPUT"; echo 'chunk2=[]' >> "$GITHUB_OUTPUT"
+          elif [ "$MODE" = "full" ]; then
+            for i in 0 1 2; do
+              echo "chunk$i=$(python scripts/discover_geofabrik_regions.py --mode full --chunk $i --chunks 3)" >> "$GITHUB_OUTPUT"
+            done
+          else
+            echo "chunk0=$(python scripts/discover_geofabrik_regions.py --mode update --batch-size "$BATCH")" >> "$GITHUB_OUTPUT"
+            echo 'chunk1=[]' >> "$GITHUB_OUTPUT"; echo 'chunk2=[]' >> "$GITHUB_OUTPUT"
+          fi
+          # Overture buildings, the same three-list split.
+          if [ "$MODE" = "single-region" ]; then
+            echo "buildings0=$(python -c 'import json,os; print(json.dumps([os.environ["REGION"].strip("/")]))')" >> "$GITHUB_OUTPUT"
+            echo 'buildings1=[]' >> "$GITHUB_OUTPUT"; echo 'buildings2=[]' >> "$GITHUB_OUTPUT"
+          elif [ "$BUILDINGS_BATCH" = "0" ]; then
+            for i in 0 1 2; do echo "buildings$i=[]" >> "$GITHUB_OUTPUT"; done
+          elif [ "$MODE" = "full" ]; then
+            for i in 0 1 2; do
+              echo "buildings$i=$(python scripts/discover_geofabrik_regions.py --kind buildings --mode full --chunk $i --chunks 3)" >> "$GITHUB_OUTPUT"
+            done
+          else
+            echo "buildings0=$(python scripts/discover_geofabrik_regions.py --kind buildings --mode update --batch-size "$BUILDINGS_BATCH")" >> "$GITHUB_OUTPUT"
+            echo 'buildings1=[]' >> "$GITHUB_OUTPUT"; echo 'buildings2=[]' >> "$GITHUB_OUTPUT"
+          fi
+          # Road networks for directions, the same three-list split.
+          if [ "$MODE" = "single-region" ]; then
+            echo "roads0=$(python -c 'import json,os; print(json.dumps([os.environ["REGION"].strip("/")]))')" >> "$GITHUB_OUTPUT"
+            echo 'roads1=[]' >> "$GITHUB_OUTPUT"; echo 'roads2=[]' >> "$GITHUB_OUTPUT"
+          elif [ "$ROADS_BATCH" = "0" ]; then
+            for i in 0 1 2; do echo "roads$i=[]" >> "$GITHUB_OUTPUT"; done
+          elif [ "$MODE" = "full" ]; then
+            for i in 0 1 2; do
+              echo "roads$i=$(python scripts/discover_geofabrik_regions.py --kind roads --mode full --chunk $i --chunks 3)" >> "$GITHUB_OUTPUT"
+            done
+          else
+            echo "roads0=$(python scripts/discover_geofabrik_regions.py --kind roads --mode update --batch-size "$ROADS_BATCH")" >> "$GITHUB_OUTPUT"
+            echo 'roads1=[]' >> "$GITHUB_OUTPUT"; echo 'roads2=[]' >> "$GITHUB_OUTPUT"
+          fi
+          cat "$GITHUB_OUTPUT"
+
+  build-0:
+    needs: plan
+    if: ${{ needs.plan.outputs.chunk0 != '[]' && needs.plan.outputs.chunk0 != '' }}
+    uses: ./.github/workflows/build_map_regions.yml
+    with:
+      regions: ${{ needs.plan.outputs.chunk0 }}
+    secrets: inherit
+
+  build-1:
+    needs: [plan, build-0]
+    if: ${{ always() && needs.plan.outputs.chunk1 != '[]' && needs.plan.outputs.chunk1 != '' }}
+    uses: ./.github/workflows/build_map_regions.yml
+    with:
+      regions: ${{ needs.plan.outputs.chunk1 }}
+    secrets: inherit
+
+  build-2:
+    needs: [plan, build-1]
+    if: ${{ always() && needs.plan.outputs.chunk2 != '[]' && needs.plan.outputs.chunk2 != '' }}
+    uses: ./.github/workflows/build_map_regions.yml
+    with:
+      regions: ${{ needs.plan.outputs.chunk2 }}
+    secrets: inherit
+
+  # ---------------------------------------------------------------- Overture buildings
+  # After the base map lists, so a single-region run publishes the map before its buildings.
+  buildings-0:
+    needs: [plan, build-0]
+    if: ${{ always() && needs.plan.outputs.buildings0 != '[]' && needs.plan.outputs.buildings0 != '' }}
+    uses: ./.github/workflows/build_buildings_regions.yml
+    with:
+      regions: ${{ needs.plan.outputs.buildings0 }}
+    secrets: inherit
+
+  buildings-1:
+    needs: [plan, buildings-0]
+    if: ${{ always() && needs.plan.outputs.buildings1 != '[]' && needs.plan.outputs.buildings1 != '' }}
+    uses: ./.github/workflows/build_buildings_regions.yml
+    with:
+      regions: ${{ needs.plan.outputs.buildings1 }}
+    secrets: inherit
+
+  buildings-2:
+    needs: [plan, buildings-1]
+    if: ${{ always() && needs.plan.outputs.buildings2 != '[]' && needs.plan.outputs.buildings2 != '' }}
+    uses: ./.github/workflows/build_buildings_regions.yml
+    with:
+      regions: ${{ needs.plan.outputs.buildings2 }}
+    secrets: inherit
+
+  # ---------------------------------------------------------------- road networks
+  roads-0:
+    needs: [plan, build-0]
+    if: ${{ always() && needs.plan.outputs.roads0 != '[]' && needs.plan.outputs.roads0 != '' }}
+    uses: ./.github/workflows/build_roads_regions.yml
+    with:
+      regions: ${{ needs.plan.outputs.roads0 }}
+    secrets: inherit
+
+  roads-1:
+    needs: [plan, roads-0]
+    if: ${{ always() && needs.plan.outputs.roads1 != '[]' && needs.plan.outputs.roads1 != '' }}
+    uses: ./.github/workflows/build_roads_regions.yml
+    with:
+      regions: ${{ needs.plan.outputs.roads1 }}
+    secrets: inherit
+
+  roads-2:
+    needs: [plan, roads-1]
+    if: ${{ always() && needs.plan.outputs.roads2 != '[]' && needs.plan.outputs.roads2 != '' }}
+    uses: ./.github/workflows/build_roads_regions.yml
+    with:
+      regions: ${{ needs.plan.outputs.roads2 }}
+    secrets: inherit
+
+  # ---------------------------------------------------------------- search data
+  geonames:
+    if: ${{ github.event.schedule == '17 5 1 * *' || github.event.inputs.search_data == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "requests>=2.31,<3.0" "huggingface_hub>=0.23,<1.0"
+      - name: Build the GeoNames index (every place name in the world)
+        run: |
+          python scripts/ingest_geonames.py --country allCountries
+          gzip -f -9 data/openalbedo_geonames.db
+      - name: Publish, replacing the old file
+        run: python scripts/cloud_publish_hf.py --file data/openalbedo_geonames.db.gz --path-in-repo openalbedo_geonames.db.gz
+
+  places:
+    if: ${{ github.event.schedule == '17 5 1 * *' || github.event.inputs.search_data == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "overturemaps>=2.1,<3" "pyarrow>=14" "huggingface_hub>=0.23,<1.0"
+      - name: Build places for this job's 10-degree squares (Overture Maps, CDLA Permissive 2.0)
+        run: python scripts/build_places_cells.py --job ${{ matrix.job }} --jobs 24 --out-dir data/places_cells
+      - name: Publish all squares of this job in one commit, replacing the old ones
+        run: |
+          ls -la data/places_cells
+          python - <<'PY'
+          import os, time
+          from pathlib import Path
+          from huggingface_hub import HfApi
+          files = list(Path("data/places_cells").glob("*.db.gz"))
+          if not files:
+              raise SystemExit("No places in this job's squares.")
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          for attempt in range(5):
+              try:
+                  api.upload_folder(repo_id=os.environ["HF_DATASET_REPO"], repo_type="dataset",
+                                    folder_path="data/places_cells", path_in_repo="places",
+                                    allow_patterns=["*.db.gz"],
+                                    commit_message=f"Places, job ${{ matrix.job }}: {len(files)} squares")
+                  break
+              except Exception as exc:
+                  print(f"upload attempt {attempt + 1} failed: {exc}")
+                  time.sleep(60 * (attempt + 1))
+          else:
+              raise SystemExit("upload failed")
+          PY
+
+  # ---------------------------------------------------------------- cleanup
+  remove-duplicates:
+    if: ${{ github.event.inputs.remove_duplicates == 'true' || (github.event_name == 'schedule' && github.event.schedule != '17 5 1 * *') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "huggingface_hub>=0.23,<1.0"
+      - run: python scripts/hf_remove_duplicates.py --apply
+
+  # ---------------------------------------------------------------- index and dataset page
+  publish-index:
+    needs: [plan, build-0, build-1, build-2, buildings-0, buildings-1, buildings-2, roads-0, roads-1, roads-2, places, remove-duplicates]
+    if: ${{ always() && (needs.plan.result == 'success' || needs.places.result == 'success' || needs.remove-duplicates.result == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "requests>=2.31,<3.0" "huggingface_hub>=0.23,<1.0"
+      - name: Rewrite regions.json and the dataset page from what is published now
+        run: |
+          python - <<'PY'
+          import importlib.util, json
+          from pathlib import Path
+          # world_map.py on its own: the package's __init__ needs imaging libraries.
+          spec = importlib.util.spec_from_file_location("world_map", "openalbedo/engine/world_map.py")
+          wm = importlib.util.module_from_spec(spec); spec.loader.exec_module(wm)
+          manifest = wm.build_manifest()
+          if manifest["region_count"] < 400:
+              raise SystemExit(f"Only {manifest['region_count']} regions read; leaving the index as it is.")
+          Path("data/map_regions.json").write_text(json.dumps(manifest, indent=1), encoding="utf-8")
+          print(manifest["region_count"], "regions,", manifest["total_size_gb"], "GB")
+          PY
+          python scripts/hf_dataset_card.py --push
+      - name: How complete the map is (quality.json on the dataset, summary on this page)
+        run: |
+          python scripts/map_quality.py --out data/map_quality.json --summary "$GITHUB_STEP_SUMMARY"
+          python scripts/cloud_publish_hf.py --file data/map_quality.json --path-in-repo quality.json
