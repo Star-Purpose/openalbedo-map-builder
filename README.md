@@ -2,7 +2,7 @@
 
 Builds the OpenAlbedo Maps files (map regions, roads, buildings, land cover, place names) from
 open map data and publishes them to the Hugging Face dataset
-[openalbedo/openalbedo-world-map](https://huggingface.co/datasets/openalbedo/openalbedo-world-map).
+[StarPurpose/openalbedo-world-map](https://huggingface.co/datasets/StarPurpose/openalbedo-world-map).
 The builds run on GitHub Actions every day.
 
 OpenAlbedo is a product of **StarPurpose**. This repository is not open source: it may be viewed

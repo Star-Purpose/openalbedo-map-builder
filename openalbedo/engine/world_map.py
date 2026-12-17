@@ -37,7 +37,7 @@ import requests
 logger = logging.getLogger(__name__)
 
 HF_DATASET_REPO = os.environ.get(
-    "OPENALBEDO_HF_DATASET_REPO", os.environ.get("HF_DATASET_REPO", "openalbedo/openalbedo-world-map")
+    "OPENALBEDO_HF_DATASET_REPO", os.environ.get("HF_DATASET_REPO", "StarPurpose/openalbedo-world-map")
 ).strip()
 MANIFEST_PATH = Path(__file__).resolve().parents[2] / "data" / "map_regions.json"
 MANIFEST_MAX_AGE_S = 24 * 3600

@@ -20,7 +20,7 @@ import os
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
-REPO = os.environ.get("HF_DATASET_REPO") or "openalbedo/openalbedo-world-map"
+REPO = os.environ.get("HF_DATASET_REPO") or "StarPurpose/openalbedo-world-map"
 MAP, BUILDINGS, ROADS = "openalbedo-", "openalbedo-buildings-", "openalbedo-roads-"
 LEGACY = {"eastern-zone": "asia-india-eastern-zone"}  # the first map file kept its short name
 

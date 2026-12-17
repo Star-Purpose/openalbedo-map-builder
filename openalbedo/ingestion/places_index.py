@@ -29,7 +29,7 @@ PLACES_DIR = Path(os.environ.get("OPENALBEDO_PLACES_DIR") or Path(__file__).reso
 CREDIT = "Overture Maps Foundation (CDLA Permissive 2.0)"
 CELL_DEG = 10
 MAX_NAME_REGIONS = 4  # names files read around one point: its region and border neighbours
-HF_REPO = os.environ.get("OPENALBEDO_HF_DATASET_REPO", os.environ.get("HF_DATASET_REPO", "openalbedo/openalbedo-world-map")).strip()
+HF_REPO = os.environ.get("OPENALBEDO_HF_DATASET_REPO", os.environ.get("HF_DATASET_REPO", "StarPurpose/openalbedo-world-map")).strip()
 
 
 def cell_name(lat: float, lon: float) -> str:

@@ -16,7 +16,7 @@ import sys
 
 from huggingface_hub import CommitOperationDelete, HfApi
 
-REPO = os.environ.get("HF_DATASET_REPO") or "openalbedo/openalbedo-world-map"
+REPO = os.environ.get("HF_DATASET_REPO") or "StarPurpose/openalbedo-world-map"
 BUNDLES = [
     "openalbedo-australia-oceania.pmtiles",
     "openalbedo-central-america.pmtiles",

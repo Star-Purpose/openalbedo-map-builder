@@ -120,7 +120,7 @@ def header_bounds(raw: bytes) -> Optional[BBox]:
 def published_bounds(file_name: str) -> Optional[BBox]:
     import requests
 
-    repo = os.environ.get("HF_DATASET_REPO", "").strip() or "openalbedo/openalbedo-world-map"
+    repo = os.environ.get("HF_DATASET_REPO", "").strip() or "StarPurpose/openalbedo-world-map"
     url = f"https://huggingface.co/datasets/{repo}/resolve/main/{file_name}"
     try:
         r = requests.get(url, headers={"Range": "bytes=0-126"}, timeout=30)

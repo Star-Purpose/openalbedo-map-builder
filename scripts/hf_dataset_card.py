@@ -13,7 +13,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = os.environ.get("HF_DATASET_REPO", "openalbedo/openalbedo-world-map")
+REPO = os.environ.get("HF_DATASET_REPO", "StarPurpose/openalbedo-world-map")
 
 CONTINENTS = {
     "africa": "Africa", "antarctica": "Antarctica", "asia": "Asia", "australia-oceania": "Australia and Oceania",
