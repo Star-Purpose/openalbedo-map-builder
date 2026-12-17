@@ -1,0 +1,43 @@
+name: Owner review
+
+# The free GitHub plan cannot require code-owner approval on a private repo. This makes it
+# visible instead: a red cross on every pull request until an owner of each changed folder
+# (see CODEOWNERS) approves, and an issue for the founders if one is merged without it.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  pull_request_review:
+    types: [submitted, dismissed]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: write
+
+concurrency:
+  group: owner-review-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Owners approved the pull request
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: python3 .github/scripts/check_owner_review.py pr "${{ github.event.pull_request.number }}"
+
+      - name: Report a merge that skipped owner review
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: python3 .github/scripts/check_owner_review.py merged "${{ github.sha }}"

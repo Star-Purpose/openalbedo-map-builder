@@ -1,0 +1,29 @@
+name: Feature
+description: Something new for a customer or for the team
+labels: ["type: feature"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [map regions, roads, buildings, land cover, search data, workflows, not sure]
+    validations:
+      required: true
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Which plan gets it
+      options: [Free, internal only]
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who needs it and why
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: How we know it is done
+      description: What a reviewer can run or see.

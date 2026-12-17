@@ -1,0 +1,49 @@
+name: Main guard
+
+# The free GitHub plan cannot block direct pushes to main on a private repo.
+# This makes them visible instead: any commit on main that did not come from
+# a merged pull request opens an issue for the founders.
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check every pushed commit came through a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.event.after }}
+          PUSHER: ${{ github.event.pusher.name }}
+        run: |
+          # Founders may push directly while the team is two people.
+          # Remove this line once employees join.
+          case "$PUSHER" in ankita-auth|jibitesh-auth) echo "Founder push."; exit 0;; esac
+          if [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            shas="$AFTER"
+          else
+            shas=$(gh api "repos/$REPO/compare/$BEFORE...$AFTER" --jq '.commits[].sha')
+          fi
+          direct=""
+          for sha in $shas; do
+            n=$(gh api "repos/$REPO/commits/$sha/pulls" --jq '[.[] | select(.merged_at != null)] | length')
+            [ "$n" = "0" ] && direct="$direct $sha"
+          done
+          if [ -n "$direct" ]; then
+            body="$PUSHER pushed to main without a pull request:"
+            for sha in $direct; do body="$body
+          - $sha"; done
+            gh issue create -R "$REPO" --title "Direct push to main by $PUSHER" --body "$body" --label "priority: P1"
+            exit 1
+          fi
+          echo "All commits came through pull requests."
