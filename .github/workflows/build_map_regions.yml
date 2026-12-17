@@ -13,7 +13,7 @@ on:
         type: string
 
 env:
-  HF_TOKEN: ${{ secrets.HF_TOKEN_ANKITA || secrets.HF_TOKEN }}
+  HF_TOKEN: ${{ secrets.HF_TOKEN_ANKITA || secrets.HF_TOKEN_JIBITESH || secrets.HF_TOKEN }}
   HF_DATASET_REPO: ${{ secrets.HF_DATASET_REPO || 'openalbedo/openalbedo-world-map' }}
   PYTHONUNBUFFERED: "1"
 
