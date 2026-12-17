@@ -43,7 +43,7 @@ BBBIKE_BASE = "https://download.bbbike.org/osm/bbbike"
 # Land Geofabrik serves only inside a parent extract ("<parent>/rest"): the parent is
 # downloaded and cut to this outline with osmium. See scripts/discover_geofabrik_regions.py.
 REST_LIST = Path(__file__).resolve().parents[2] / "data" / "geofabrik_rest_regions.json"
-BROWSER_USER_AGENT = "OpenAlbedoMaps/1.0 (+https://github.com/Star-Purpose/OpenAlbedo)"  # say who we are
+BROWSER_USER_AGENT = "OpenAlbedoMaps/1.0 (+https://github.com/StarPurpose/OpenAlbedo)"  # say who we are
 
 _INDEX_CACHE = None
 
