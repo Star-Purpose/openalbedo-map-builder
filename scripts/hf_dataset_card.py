@@ -69,7 +69,7 @@ size_categories:
 
 # OpenAlbedo Maps
 
-A free vector map of the whole world, built by OpenAlbedo, a product of StarPurpose ([map builder](https://github.com/Star-Purpose/openalbedo-map-builder)).
+A free vector map of the whole world, built by OpenAlbedo, a product of StarPurpose ([map builder](https://github.com/StarPurpose/openalbedo-map-builder)).
 {len(regions)} regions, {total_gb:.1f} GB, rebuilt automatically from the latest map data.
 
 Free for everyone, including commercial use. No account and no API key.
@@ -157,7 +157,7 @@ squares are from [Overture Maps](https://overturemaps.org/) under CDLA Permissiv
 ## Maintainers
 
 Jibitesh Kumar Mishra and Ankita Singh. Report problems on
-[GitHub](https://github.com/Star-Purpose/openalbedo-map-builder/issues).
+[GitHub](https://github.com/StarPurpose/openalbedo-map-builder/issues).
 """
 
 
