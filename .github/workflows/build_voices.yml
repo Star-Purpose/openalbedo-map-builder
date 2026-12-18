@@ -1,0 +1,84 @@
+name: Build voices
+
+# Spoken Ask-a-local lines for OpenAlbedo Maps, made ahead with free, open models and published to
+# the public dataset StarPurpose/openalbedo-voices (scripts/build_voices.py). Indian languages:
+# AI4Bharat IndicF5 with native speakers' reference voices from AI4Bharat Rasa (CC BY 4.0);
+# English and other languages: Resemble AI Chatterbox Multilingual. Clips already made are skipped,
+# so running it again continues where the last run stopped.
+# Free: GitHub runners, CPU only. Needs HF_TOKEN_JIBITESH or HF_TOKEN_ANKITA (an account that
+# accepted the IndicF5 terms, with write access to the StarPurpose datasets).
+
+on:
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "Job file in the voices dataset"
+        default: "jobs/odisha.jsonl"
+      shards:
+        description: "Indian-language runners side by side (1-20)"
+        default: "16"
+
+env:
+  HF_TOKEN: ${{ secrets.HF_TOKEN_JIBITESH || secrets.HF_TOKEN_ANKITA || secrets.HF_TOKEN }}
+  VOICE_REPO: StarPurpose/openalbedo-voices
+  PYTHONUNBUFFERED: "1"
+  HF_HUB_DISABLE_XET: "1"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.s.outputs.list }}
+    steps:
+      - id: s
+        run: |
+          n="${{ inputs.shards }}"; n=$(( n < 1 ? 1 : (n > 20 ? 20 : n) ))
+          echo "list=$(python3 -c "import json;print(json.dumps(list(range($n))))")" >> "$GITHUB_OUTPUT"
+
+  indic:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Install IndicF5 and IndicXlit
+        run: |
+          python -m pip install -q "pip<24.1"
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1+cpu" "torchaudio==2.5.1+cpu"
+          pip install -q "git+https://github.com/ai4bharat/IndicF5.git"
+          pip install -q "transformers==4.49.0" "datasets==3.3.2" "huggingface_hub==0.29.1" "accelerate==1.4.0" soundfile
+          pip install -q ai4bharat-transliteration || echo "IndicXlit did not install; Latin names stay as written"
+      - name: Speak
+        run: python scripts/build_voices.py --jobs "${{ inputs.jobs }}" --engine indic --shard ${{ matrix.shard }} --shards ${{ strategy.job-total }}
+
+  chatterbox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Chatterbox
+        run: |
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.6.0+cpu" "torchaudio==2.6.0+cpu"
+          pip install -q chatterbox-tts soundfile "huggingface_hub>=0.23"
+      - name: Speak
+        run: python scripts/build_voices.py --jobs "${{ inputs.jobs }}" --engine chatterbox --shard ${{ matrix.shard }} --shards 2
