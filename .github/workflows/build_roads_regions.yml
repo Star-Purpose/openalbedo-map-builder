@@ -21,7 +21,8 @@ on:
         type: string
 
 env:
-  HF_TOKEN: ${{ secrets.HF_TOKEN_ANKITA || secrets.HF_TOKEN_JIBITESH || secrets.HF_TOKEN }}
+  # The founders take turns: odd runs publish as Jibitesh, even runs as Ankita.
+  HF_TOKEN: ${{ (endsWith(github.run_number, '1') || endsWith(github.run_number, '3') || endsWith(github.run_number, '5') || endsWith(github.run_number, '7') || endsWith(github.run_number, '9')) && (secrets.HF_TOKEN_JIBITESH || secrets.HF_TOKEN_ANKITA) || secrets.HF_TOKEN_ANKITA || secrets.HF_TOKEN_JIBITESH || secrets.HF_TOKEN }}
   HF_DATASET_REPO: ${{ secrets.HF_DATASET_REPO }}
   PYTHONUNBUFFERED: "1"
 
